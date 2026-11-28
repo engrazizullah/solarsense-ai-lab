@@ -37,3 +37,17 @@ def limit_ask(request: Request) -> None:
         raise HTTPException(
             429, "Too many questions. Please wait a minute and try again."
         )
+
+
+advisor_limiter = RateLimiter(
+    limit=6, window_s=60
+)  # each agent turn uses several LLM calls
+
+
+def limit_advisor(request: Request) -> None:
+    """FastAPI dependency: max 6 Solar Advisor turns per minute per client IP."""
+    key = request.client.host if request.client else "unknown"
+    if not advisor_limiter.allow(key):
+        raise HTTPException(
+            429, "Too many requests. Please wait a minute and try again."
+        )
