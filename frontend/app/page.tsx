@@ -1,69 +1,154 @@
-import Image from "next/image";
+import Link from "next/link";
+
+import ForecastStrip from "@/components/ForecastStrip";
+
+const TOOLS = [
+  {
+    href: "/forecast",
+    icon: "📈",
+    title: "Solar Forecast",
+    text: "Tomorrow’s sunlight for your city, from a model trained on 3 years of weather data.",
+  },
+  {
+    href: "/battery",
+    icon: "🔋",
+    title: "Battery Calculator",
+    text: "Find the right backup size for lithium (LiFePO4), lead-acid or sodium-ion batteries.",
+  },
+  {
+    href: "/data-pipeline",
+    icon: "🌤",
+    title: "Weather Data",
+    text: "Daily sunlight, temperature and rain for 5 cities, updated automatically every morning.",
+  },
+  {
+    href: "/python-core",
+    icon: "🧾",
+    title: "Data Check",
+    text: "Upload your inverter’s CSV export and instantly see gaps, errors and duplicates.",
+  },
+];
+
+const SOON = ["📷 Panel Doctor", "🏷 Fair Price Check", "💬 Ask Solar", "🤖 Solar Advisor"];
+
+const STEPS = [
+  { n: "01", title: "Collect", text: "Weather for 5 cities is fetched every morning at 06:30." },
+  { n: "02", title: "Store", text: "Saved in PostgreSQL, with no duplicates even if a job re-runs." },
+  { n: "03", title: "Predict", text: "A tested model forecasts tomorrow and is checked against a baseline." },
+  { n: "04", title: "Serve", text: "A fast API powers this website and every tool on it." },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main>
+      <section className="relative overflow-hidden">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute -top-48 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-amber-400/25 blur-3xl dark:bg-amber-500/10"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+        <div className="relative mx-auto max-w-6xl px-6 pt-20 pb-16 text-center">
+          <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/70 bg-amber-50 px-3 py-1 text-xs font-medium text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-300">
+            ☀ Built for Pakistani homes
+          </span>
+          <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
+            Make every{" "}
+            <span className="bg-linear-to-r from-amber-500 to-orange-600 bg-clip-text text-transparent">
+              sunny day
+            </span>{" "}
+            count
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mx-auto mt-5 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
+            Forecast tomorrow’s sunlight, size your battery backup and learn how to run a safe solar system,
+            powered by real weather data and machine learning.
           </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link
+              href="/forecast"
+              className="rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-zinc-700 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
+            >
+              See tomorrow’s sun →
+            </Link>
+            <Link
+              href="/battery"
+              className="rounded-full border border-zinc-300 px-6 py-3 text-sm font-semibold transition hover:border-amber-500 hover:text-amber-700 dark:border-zinc-700 dark:hover:text-amber-300"
+            >
+              Size a battery
+            </Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="mx-auto max-w-6xl space-y-4 px-6">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <h2 className="text-2xl font-bold tracking-tight">Tomorrow’s sunlight</h2>
+          <Link href="/forecast" className="text-sm font-medium text-amber-700 hover:underline dark:text-amber-400">
+            How accurate is this? →
+          </Link>
         </div>
-      </main>
-    </div>
+        <ForecastStrip />
+      </section>
+
+      <section className="mx-auto mt-20 max-w-6xl space-y-6 px-6">
+        <h2 className="text-2xl font-bold tracking-tight">Tools</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {TOOLS.map((t) => (
+            <Link
+              key={t.href}
+              href={t.href}
+              className="group flex gap-4 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-amber-500/60"
+            >
+              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-50 text-2xl dark:bg-amber-500/10">
+                {t.icon}
+              </span>
+              <span className="space-y-1">
+                <span className="block font-semibold group-hover:text-amber-700 dark:group-hover:text-amber-300">
+                  {t.title} →
+                </span>
+                <span className="block text-sm text-zinc-600 dark:text-zinc-400">{t.text}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+        <div className="flex flex-wrap items-center gap-2 text-sm text-zinc-500">
+          <span>Coming soon:</span>
+          {SOON.map((s) => (
+            <span key={s} className="rounded-full border border-dashed border-zinc-300 px-3 py-1 dark:border-zinc-700">
+              {s}
+            </span>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto mt-20 max-w-6xl space-y-6 px-6">
+        <h2 className="text-2xl font-bold tracking-tight">How it works</h2>
+        <div className="grid gap-4 sm:grid-cols-4">
+          {STEPS.map((s) => (
+            <div key={s.n} className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-zinc-200">
+              <p className="text-sm font-bold text-amber-600 dark:text-amber-400">{s.n}</p>
+              <p className="mt-2 font-semibold">{s.title}</p>
+              <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{s.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto mt-20 max-w-6xl px-6">
+        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl bg-linear-to-br from-amber-400 to-orange-500 p-8 text-white sm:flex-row sm:items-center sm:p-10">
+          <div className="space-y-2">
+            <h2 className="text-2xl font-bold">Solar is safe when it is done right</h2>
+            <p className="max-w-xl text-white/90">
+              Read our plain-language guides on earthing, batteries, panel cleaning and getting the most from every
+              kW.
+            </p>
+          </div>
+          <Link
+            href="/blog"
+            className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-orange-600 shadow-sm transition hover:bg-orange-50"
+          >
+            Read the guides →
+          </Link>
+        </div>
+      </section>
+    </main>
   );
 }
