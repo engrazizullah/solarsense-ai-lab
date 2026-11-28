@@ -30,7 +30,7 @@ const TOOLS = [
   },
 ];
 
-const SOON = ["📷 Panel Doctor", "🏷 Fair Price Check", "🤖 Solar Advisor"];
+const SOON = ["📷 Panel Doctor", "🏷 Fair Price Check"];
 
 const STEPS = [
   { n: "01", title: "Collect", text: "Weather for 5 cities is fetched every morning at 06:30." },
@@ -93,27 +93,40 @@ export default function Home() {
 
       <section className="mx-auto mt-20 max-w-6xl space-y-6 px-6">
         <h2 className="text-2xl font-bold tracking-tight">Tools</h2>
-        <Link
-          href="/ask"
-          className="group flex flex-col gap-4 rounded-2xl bg-linear-to-br from-zinc-900 to-zinc-800 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:flex-row sm:items-center sm:justify-between"
-        >
-          <span className="flex gap-4">
-            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-linear-to-br from-amber-400 to-orange-500 text-2xl">
-              💬
-            </span>
-            <span className="space-y-1">
-              <span className="block font-semibold">
-                Ask Solar <span className="ml-1 rounded-full bg-white/15 px-2 py-0.5 text-xs">AI · new</span>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {[
+            {
+              href: "/ask",
+              icon: "💬",
+              title: "Ask Solar",
+              tag: "RAG",
+              text: "Questions answered from our guides, with sources shown.",
+            },
+            {
+              href: "/advisor",
+              icon: "🤖",
+              title: "Solar Advisor",
+              tag: "AI agent",
+              text: "Describe your home; the agent sizes batteries, checks forecasts and shows its steps.",
+            },
+          ].map((f) => (
+            <Link
+              key={f.href}
+              href={f.href}
+              className="group flex gap-4 rounded-2xl bg-linear-to-br from-zinc-900 to-zinc-800 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+            >
+              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-linear-to-br from-amber-400 to-orange-500 text-2xl">
+                {f.icon}
               </span>
-              <span className="block text-sm text-zinc-300">
-                Ask anything about earthing, batteries or cleaning. Answers come from our guides, with sources.
+              <span className="space-y-1">
+                <span className="block font-semibold">
+                  {f.title} → <span className="ml-1 rounded-full bg-white/15 px-2 py-0.5 text-xs">{f.tag}</span>
+                </span>
+                <span className="block text-sm text-zinc-300">{f.text}</span>
               </span>
-            </span>
-          </span>
-          <span className="shrink-0 rounded-full bg-white px-5 py-2 text-sm font-semibold text-zinc-900 group-hover:bg-amber-100">
-            Ask a question →
-          </span>
-        </Link>
+            </Link>
+          ))}
+        </div>
         <div className="grid gap-4 sm:grid-cols-2">
           {TOOLS.map((t) => (
             <Link

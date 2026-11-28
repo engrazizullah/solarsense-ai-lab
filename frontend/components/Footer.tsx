@@ -13,6 +13,7 @@ export default function Footer() {
           <ul className="space-y-1 text-zinc-500">
             <li><Link href="/forecast" className="hover:text-amber-600">Solar forecast</Link></li>
             <li><Link href="/ask" className="hover:text-amber-600">Ask Solar (AI)</Link></li>
+            <li><Link href="/advisor" className="hover:text-amber-600">Solar Advisor (agent)</Link></li>
             <li><Link href="/battery" className="hover:text-amber-600">Battery calculator</Link></li>
             <li><Link href="/data-pipeline" className="hover:text-amber-600">Weather data</Link></li>
             <li><Link href="/python-core" className="hover:text-amber-600">Data check</Link></li>
