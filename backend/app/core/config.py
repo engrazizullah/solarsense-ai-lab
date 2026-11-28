@@ -13,6 +13,8 @@ class Settings(BaseSettings):
 
     database_url: str
     enable_scheduler: bool = False
+    groq_api_key: str = ""  # empty = Ask Solar returns 503 instead of crashing
+    groq_model: str = "openai/gpt-oss-20b"
 
 
 @lru_cache

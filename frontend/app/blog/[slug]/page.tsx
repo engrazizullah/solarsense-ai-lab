@@ -44,9 +44,14 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       <aside className="mt-12 rounded-2xl border border-amber-200 bg-amber-50 p-6">
         <p className="font-semibold">Have a question about your system?</p>
         <p className="mt-1 text-sm text-zinc-600">
-          Soon you can ask <strong>Ask Solar</strong>, our AI assistant that answers from these guides and shows its
-          sources.
+          <strong>Ask Solar</strong>, our AI assistant, answers from these guides and shows its sources.
         </p>
+        <Link
+          href="/ask"
+          className="mt-3 inline-block rounded-full bg-zinc-900 px-4 py-2 text-sm font-semibold text-white hover:bg-zinc-700"
+        >
+          Ask Solar →
+        </Link>
       </aside>
 
       {others.length > 0 && (
