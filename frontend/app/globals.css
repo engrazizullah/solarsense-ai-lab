@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 /* Light theme only: `dark:` classes now apply only inside a `.dark` class, which we never add. */
 @custom-variant dark (&:where(.dark, .dark *));

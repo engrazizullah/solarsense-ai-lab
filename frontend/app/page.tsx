@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import ForecastStrip from "@/components/ForecastStrip";
+import { getAllPosts } from "@/lib/blog";
 
 const TOOLS = [
   {
@@ -29,7 +30,7 @@ const TOOLS = [
   },
 ];
 
-const SOON = ["📷 Panel Doctor", "🏷 Fair Price Check", "💬 Ask Solar", "🤖 Solar Advisor"];
+const SOON = ["💬 Ask Solar", "📷 Panel Doctor", "🏷 Fair Price Check", "🤖 Solar Advisor"];
 
 const STEPS = [
   { n: "01", title: "Collect", text: "Weather for 5 cities is fetched every morning at 06:30." },
@@ -39,15 +40,17 @@ const STEPS = [
 ];
 
 export default function Home() {
+  const posts = getAllPosts().slice(0, 3);
+
   return (
     <main>
       <section className="relative overflow-hidden">
         <div
           aria-hidden
-          className="pointer-events-none absolute -top-48 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-amber-400/25 blur-3xl dark:bg-amber-500/10"
+          className="pointer-events-none absolute -top-48 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-amber-400/25 blur-3xl"
         />
         <div className="relative mx-auto max-w-6xl px-6 pt-20 pb-16 text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/70 bg-amber-50 px-3 py-1 text-xs font-medium text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-300">
+          <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/70 bg-amber-50 px-3 py-1 text-xs font-medium text-amber-800">
             ☀ Built for Pakistani homes
           </span>
           <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
@@ -57,20 +60,20 @@ export default function Home() {
             </span>{" "}
             count
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
+          <p className="mx-auto mt-5 max-w-2xl text-lg text-zinc-600">
             Forecast tomorrow’s sunlight, size your battery backup and learn how to run a safe solar system,
             powered by real weather data and machine learning.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
               href="/forecast"
-              className="rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-zinc-700 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
+              className="rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-zinc-700"
             >
               See tomorrow’s sun →
             </Link>
             <Link
               href="/battery"
-              className="rounded-full border border-zinc-300 px-6 py-3 text-sm font-semibold transition hover:border-amber-500 hover:text-amber-700 dark:border-zinc-700 dark:hover:text-amber-300"
+              className="rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold transition hover:border-amber-500 hover:text-amber-700"
             >
               Size a battery
             </Link>
@@ -81,7 +84,7 @@ export default function Home() {
       <section className="mx-auto max-w-6xl space-y-4 px-6">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <h2 className="text-2xl font-bold tracking-tight">Tomorrow’s sunlight</h2>
-          <Link href="/forecast" className="text-sm font-medium text-amber-700 hover:underline dark:text-amber-400">
+          <Link href="/forecast" className="text-sm font-medium text-amber-700 hover:underline">
             How accurate is this? →
           </Link>
         </div>
@@ -95,16 +98,14 @@ export default function Home() {
             <Link
               key={t.href}
               href={t.href}
-              className="group flex gap-4 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-amber-500/60"
+              className="group flex gap-4 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md"
             >
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-50 text-2xl dark:bg-amber-500/10">
+              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-50 text-2xl">
                 {t.icon}
               </span>
               <span className="space-y-1">
-                <span className="block font-semibold group-hover:text-amber-700 dark:group-hover:text-amber-300">
-                  {t.title} →
-                </span>
-                <span className="block text-sm text-zinc-600 dark:text-zinc-400">{t.text}</span>
+                <span className="block font-semibold group-hover:text-amber-700">{t.title} →</span>
+                <span className="block text-sm text-zinc-600">{t.text}</span>
               </span>
             </Link>
           ))}
@@ -112,7 +113,7 @@ export default function Home() {
         <div className="flex flex-wrap items-center gap-2 text-sm text-zinc-500">
           <span>Coming soon:</span>
           {SOON.map((s) => (
-            <span key={s} className="rounded-full border border-dashed border-zinc-300 px-3 py-1 dark:border-zinc-700">
+            <span key={s} className="rounded-full border border-dashed border-zinc-300 px-3 py-1">
               {s}
             </span>
           ))}
@@ -124,10 +125,33 @@ export default function Home() {
         <div className="grid gap-4 sm:grid-cols-4">
           {STEPS.map((s) => (
             <div key={s.n} className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-zinc-200">
-              <p className="text-sm font-bold text-amber-600 dark:text-amber-400">{s.n}</p>
+              <p className="text-sm font-bold text-amber-600">{s.n}</p>
               <p className="mt-2 font-semibold">{s.title}</p>
-              <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{s.text}</p>
+              <p className="mt-1 text-sm text-zinc-600">{s.text}</p>
             </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto mt-20 max-w-6xl space-y-6 px-6">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <h2 className="text-2xl font-bold tracking-tight">Solar guides & safety</h2>
+          <Link href="/blog" className="text-sm font-medium text-amber-700 hover:underline">
+            All guides →
+          </Link>
+        </div>
+        <div className="grid gap-4 sm:grid-cols-3">
+          {posts.map((p) => (
+            <Link
+              key={p.slug}
+              href={`/blog/${p.slug}`}
+              className="group rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md"
+            >
+              <span className="text-3xl">{p.emoji}</span>
+              <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-amber-600">{p.category}</p>
+              <p className="mt-1 font-semibold leading-snug group-hover:text-amber-700">{p.title}</p>
+              <p className="mt-2 text-sm text-zinc-500">{p.readMinutes} min read</p>
+            </Link>
           ))}
         </div>
       </section>
@@ -137,15 +161,15 @@ export default function Home() {
           <div className="space-y-2">
             <h2 className="text-2xl font-bold">Solar is safe when it is done right</h2>
             <p className="max-w-xl text-white/90">
-              Read our plain-language guides on earthing, batteries, panel cleaning and getting the most from every
-              kW.
+              Start with our earthing guide: what must be earthed, how a good earth pit works and the warning signs
+              to watch for.
             </p>
           </div>
           <Link
-            href="/blog"
+            href="/blog/solar-earthing-safety"
             className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-orange-600 shadow-sm transition hover:bg-orange-50"
           >
-            Read the guides →
+            Read the earthing guide →
           </Link>
         </div>
       </section>
