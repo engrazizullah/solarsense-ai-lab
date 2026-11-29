@@ -7,7 +7,6 @@ import json
 import math
 from datetime import UTC, datetime
 
-import joblib
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.linear_model import LinearRegression
@@ -21,6 +20,7 @@ from app.ml.forecast import (
     METRICS_PATH,
     MODEL_PATH,
     TARGET,
+    LinearModel,
     build_features,
 )
 from app.models.weather import WeatherDaily
@@ -88,7 +88,11 @@ def main() -> None:
     }
 
     ARTIFACT_DIR.mkdir(exist_ok=True)
-    joblib.dump({"model": best_model, "features": FEATURES}, MODEL_PATH)
+    if not hasattr(best_model, "coef_"):
+        # The API serves models with NumPy only (no scikit-learn in memory).
+        raise SystemExit(f"{best['name']} won, but only linear models can be served.")
+    served = LinearModel.from_fitted(best_model, FEATURES)
+    MODEL_PATH.write_text(json.dumps(served.to_dict(), indent=2), encoding="utf-8")
     metrics = {
         "trained_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "train_period": [

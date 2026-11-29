@@ -1,0 +1,9 @@
+# Never send secrets or heavy local folders into the image
+.env
+**/.venv
+**/node_modules
+**/.next
+**/__pycache__
+.git
+data
+docs
