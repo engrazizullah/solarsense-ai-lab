@@ -59,7 +59,7 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div
           aria-hidden
-          className="pointer-events-none absolute -top-48 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-amber-400/25 blur-3xl"
+          className="pointer-events-none absolute -top-48 left-1/2 h-130 w-225 -translate-x-1/2 rounded-full bg-amber-400/25 blur-3xl"
         />
         <div className="relative mx-auto max-w-6xl px-6 pt-20 pb-16 text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/70 bg-amber-50 px-3 py-1 text-xs font-medium text-amber-800">

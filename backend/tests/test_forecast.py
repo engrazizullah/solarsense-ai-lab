@@ -48,6 +48,7 @@ def test_forecast_next_predicts_the_following_day():
     day, value = forecast_next(make_history(10), "Lahore", model)
     assert day == date(2026, 1, 11)
     assert value == 4.57  # rounded to 2 decimals
+    assert model.seen is not None  # the model really received a row
     assert model.seen["lag1"].iloc[0] == 10.0
     assert model.seen["roll7"].iloc[0] == pytest.approx(7.0)  # mean of 4..10
 

@@ -2,11 +2,12 @@
 
 import itertools
 import json
-from typing import get_args
+from typing import cast, get_args
 
 from fastapi.testclient import TestClient
 from langchain_core.language_models.fake_chat_models import GenericFakeChatModel
 from langchain_core.messages import AIMessage
+from sqlalchemy.orm import Session
 
 from app.agent.graph import GAVE_UP, build_graph, run_advisor
 from app.agent.tools import CityName, make_tools, rate_day
@@ -40,7 +41,7 @@ def fake_retriever(score: float):
 
 def tools(score: float = 0.8):
     return make_tools(
-        session=None, retriever=fake_retriever(score)
+        session=cast(Session, None), retriever=fake_retriever(score)
     )  # these tests never touch the DB
 
 
