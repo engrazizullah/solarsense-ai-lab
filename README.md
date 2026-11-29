@@ -64,6 +64,7 @@ The backend has three layers: **schemas** (Pydantic) → **services** (logic) �
 ## Results
 
 ### Solar forecast (supervised ML)
+
 Next-day sunlight (kWh/m²). The test set is the **last 365 days** and is never shuffled.
 
 | Model | MAE | RMSE | R² | Skill vs baseline |
@@ -75,18 +76,21 @@ Next-day sunlight (kWh/m²). The test set is the **last 365 days** and is never 
 The simpler model won: gradient boosting overfits two years of data. Sudden cloudy days can't be predicted from past sunlight alone, so the next step is to add weather-forecast inputs.
 
 ### Ask Solar (RAG)
+
 - 4 guides → 27 chunks → `bge-small-en-v1.5` embeddings (CPU) → pgvector cosine search → Groq LLM with a grounding prompt and citations
 - **Retrieval Hit@1: 12/12** on an in-scope evaluation set
 - **Off-topic questions: 5/6 blocked** by the similarity threshold (0.66, chosen from measured scores). The 6th was refused by the grounding prompt.
 - A hallucination found during manual testing (a formula that isn't in the guides) was fixed with a stricter prompt and added to the evaluation set
 
 ### Solar Advisor (agent)
+
 - A **LangGraph `StateGraph`**: an agent node and a `ToolNode`, looping through `tools_condition`, with a 12-step limit
 - **5 LangChain tools** that wrap the existing services: battery sizing, the forecast (with a factual rating against the 30-day average), sunlight statistics, solar output, and guide search (which reuses the RAG retriever)
 - Every number comes from a tool, and the user sees each step the agent took
 - Safety rule: the agent only repeats what the guides say and never gives hands-on electrical instructions
 
 ### Usage Patterns (unsupervised ML)
+
 K-Means over 5,500 days, using sunlight, max temperature, day–night temperature range and log rain (standardised). k = 3 was chosen by silhouette (0.376); PCA keeps 78.9% of the variance.
 
 | Day type | Share | Sunlight |
@@ -98,6 +102,7 @@ K-Means over 5,500 days, using sunlight, max temperature, day–night temperatur
 Without any labels, the clusters recover Pakistan's seasons: cool low-sun days in winter, hot sunny days before the monsoon, and rain in July and August.
 
 ### DSA Engine
+
 Each optimised algorithm is benchmarked against a naive version on real data **and** on worst-case inputs. For example, the monotonic stack is about **200× faster** and the one-pass streak about **700× faster** on worst-case inputs. Random tests comparing each pair found two real bugs: heap tie-breaking and floating-point drift.
 
 ## Engineering decisions
@@ -149,7 +154,7 @@ Tests: `cd backend && uv run pytest` (no database or API key needed).
 
 ## Project structure
 
-```
+```text
 backend/
   app/api/routes/   HTTP endpoints
   app/services/     business logic (battery, profiler, ETL, RAG, DSA)
@@ -176,4 +181,4 @@ Weather data comes from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). The g
 
 ## Author
 
-**Aziz Ullah**, Electrical Engineer → AI/ML Engineer · [LinkedIn](https://www.linkedin.com/in/chazizullah99/) · [Portfolio](https://engrazizullah.vercel.app/) · azizch19999@gmail.com
+**Aziz Ullah**, Electrical Engineer → AI/ML Engineer · [LinkedIn](https://www.linkedin.com/in/chazizullah99/) · [Portfolio](https://engrazizullah.vercel.app/) · [azizch19999@gmail.com](mailto:azizch19999@gmail.com)
