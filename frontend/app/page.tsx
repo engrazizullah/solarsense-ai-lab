@@ -28,6 +28,18 @@ const TOOLS = [
     title: "Data Check",
     text: "Upload your inverter’s CSV export and instantly see gaps, errors and duplicates.",
   },
+  {
+    href: "/patterns",
+    icon: "🧭",
+    title: "Usage Patterns",
+    text: "Machine learning finds the kinds of solar days each city gets, month by month.",
+  },
+  {
+    href: "/dsa",
+    icon: "🧮",
+    title: "DSA Engine",
+    text: "Classic algorithms on real sunlight: sunniest days, best stretches, streaks, with timings.",
+  },
 ];
 
 const SOON = ["📷 Panel Doctor", "🏷 Fair Price Check"];

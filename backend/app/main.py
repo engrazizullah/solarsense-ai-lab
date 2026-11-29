@@ -5,7 +5,16 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
-from app.api.routes import advisor, ask, battery, forecast, python_core, weather
+from app.api.routes import (
+    advisor,
+    ask,
+    battery,
+    clusters,
+    dsa,
+    forecast,
+    python_core,
+    weather,
+)
 from app.core.config import get_settings
 from app.core.logging import setup_logging
 
@@ -31,6 +40,8 @@ app.include_router(weather.router)
 app.include_router(forecast.router)
 app.include_router(ask.router)
 app.include_router(advisor.router)
+app.include_router(dsa.router)
+app.include_router(clusters.router)
 
 
 @app.get("/health")

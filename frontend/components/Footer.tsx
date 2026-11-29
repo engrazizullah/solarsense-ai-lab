@@ -16,7 +16,9 @@ export default function Footer() {
             <li><Link href="/advisor" className="hover:text-amber-600">Solar Advisor (agent)</Link></li>
             <li><Link href="/battery" className="hover:text-amber-600">Battery calculator</Link></li>
             <li><Link href="/data-pipeline" className="hover:text-amber-600">Weather data</Link></li>
+            <li><Link href="/patterns" className="hover:text-amber-600">Usage patterns (clustering)</Link></li>
             <li><Link href="/python-core" className="hover:text-amber-600">Data check</Link></li>
+            <li><Link href="/dsa" className="hover:text-amber-600">DSA engine</Link></li>
           </ul>
         </div>
         <div className="space-y-2">

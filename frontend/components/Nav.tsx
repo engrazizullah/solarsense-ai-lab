@@ -9,8 +9,10 @@ const LINKS = [
   { href: "/ask", label: "Ask Solar ✨" },
   { href: "/advisor", label: "Advisor 🤖" },
   { href: "/battery", label: "Battery" },
-  { href: "/data-pipeline", label: "Weather Data" },
+  { href: "/data-pipeline", label: "Weather" },
+  { href: "/patterns", label: "Patterns" },
   { href: "/python-core", label: "Data Check" },
+  { href: "/dsa", label: "DSA" },
   { href: "/blog", label: "Blog" },
 ];
 
@@ -38,7 +40,7 @@ export default function Nav() {
           </span>
         </Link>
 
-        <div className="hidden items-center gap-1 md:flex">
+        <div className="hidden items-center gap-1 xl:flex">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={linkClass(l.href)}>
               {l.label}
@@ -48,7 +50,7 @@ export default function Nav() {
 
         <button
           type="button"
-          className="rounded-lg p-2 text-xl md:hidden"
+          className="rounded-lg p-2 text-xl xl:hidden"
           aria-label="Open menu"
           aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
@@ -58,7 +60,7 @@ export default function Nav() {
       </nav>
 
       {open && (
-        <div className="flex flex-col gap-1 border-t border-zinc-200 px-6 py-3 md:hidden dark:border-zinc-800">
+        <div className="flex flex-col gap-1 border-t border-zinc-200 px-6 py-3 xl:hidden dark:border-zinc-800">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={linkClass(l.href)} onClick={() => setOpen(false)}>
               {l.label}
