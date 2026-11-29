@@ -1,0 +1,6908 @@
+{
+  "trained_at": "2026-11-29T06:52:44+00:00",
+  "n_days": 5500,
+  "features": [
+    {
+      "key": "irradiance_kwh_m2",
+      "label": "Sunlight"
+    },
+    {
+      "key": "temp_max_c",
+      "label": "Max temperature"
+    },
+    {
+      "key": "temp_range_c",
+      "label": "Day\u2013night range"
+    },
+    {
+      "key": "rain_log",
+      "label": "Rain (log)"
+    }
+  ],
+  "k_scores": [
+    {
+      "k": 2,
+      "inertia": 14976.6,
+      "silhouette": 0.326
+    },
+    {
+      "k": 3,
+      "inertia": 10273.5,
+      "silhouette": 0.376
+    },
+    {
+      "k": 4,
+      "inertia": 7628.5,
+      "silhouette": 0.366
+    },
+    {
+      "k": 5,
+      "inertia": 6603.4,
+      "silhouette": 0.315
+    },
+    {
+      "k": 6,
+      "inertia": 5880.4,
+      "silhouette": 0.297
+    },
+    {
+      "k": 7,
+      "inertia": 5235.0,
+      "silhouette": 0.303
+    },
+    {
+      "k": 8,
+      "inertia": 4844.4,
+      "silhouette": 0.296
+    }
+  ],
+  "chosen_k": 3,
+  "clusters": [
+    {
+      "cluster": 0,
+      "label": "Cool low-sun days",
+      "emoji": "\ud83c\udf25",
+      "days": 1986,
+      "share_pct": 36.1,
+      "avg_irradiance": 3.74,
+      "avg_temp_max": 23.7,
+      "avg_temp_range": 11.6,
+      "avg_rain_mm": 0.1,
+      "centre_z": {
+        "irradiance_kwh_m2": -0.91,
+        "temp_max_c": -0.97,
+        "temp_range_c": 0.31,
+        "rain_log": -0.36
+      }
+    },
+    {
+      "cluster": 1,
+      "label": "Hot sunny days",
+      "emoji": "\u2600\ufe0f",
+      "days": 2806,
+      "share_pct": 51.0,
+      "avg_irradiance": 5.95,
+      "avg_temp_max": 36.0,
+      "avg_temp_range": 10.8,
+      "avg_rain_mm": 0.1,
+      "centre_z": {
+        "irradiance_kwh_m2": 0.76,
+        "temp_max_c": 0.72,
+        "temp_range_c": 0.06,
+        "rain_log": -0.3
+      }
+    },
+    {
+      "cluster": 2,
+      "label": "Rainy days",
+      "emoji": "\ud83c\udf27",
+      "days": 708,
+      "share_pct": 12.9,
+      "avg_irradiance": 4.34,
+      "avg_temp_max": 29.9,
+      "avg_temp_range": 7.0,
+      "avg_rain_mm": 9.7,
+      "centre_z": {
+        "irradiance_kwh_m2": -0.45,
+        "temp_max_c": -0.12,
+        "temp_range_c": -1.1,
+        "rain_log": 2.22
+      }
+    }
+  ],
+  "pca_explained_pct": 78.9,
+  "points": [
+    {
+      "x": 0.545,
+      "y": -0.636,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-05-04"
+    },
+    {
+      "x": -0.099,
+      "y": -0.336,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-02-15"
+    },
+    {
+      "x": 0.385,
+      "y": -0.315,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-09-06"
+    },
+    {
+      "x": 1.37,
+      "y": -0.516,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-05"
+    },
+    {
+      "x": -0.31,
+      "y": 0.259,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-10-09"
+    },
+    {
+      "x": 1.316,
+      "y": 0.687,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-15"
+    },
+    {
+      "x": -0.763,
+      "y": 0.815,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-11-02"
+    },
+    {
+      "x": 0.896,
+      "y": 0.646,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-04-10"
+    },
+    {
+      "x": 0.067,
+      "y": 0.507,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-11-16"
+    },
+    {
+      "x": -0.553,
+      "y": 0.791,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-12-18"
+    },
+    {
+      "x": -0.803,
+      "y": 1.055,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-01-31"
+    },
+    {
+      "x": 1.97,
+      "y": 0.043,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-05-22"
+    },
+    {
+      "x": 1.041,
+      "y": -0.907,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-08-30"
+    },
+    {
+      "x": -1.435,
+      "y": 1.448,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-01-06"
+    },
+    {
+      "x": 0.818,
+      "y": 0.188,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-10-20"
+    },
+    {
+      "x": -0.788,
+      "y": -0.427,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-02-28"
+    },
+    {
+      "x": -0.868,
+      "y": -0.616,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-07-13"
+    },
+    {
+      "x": 0.768,
+      "y": -0.316,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-23"
+    },
+    {
+      "x": 1.003,
+      "y": -0.583,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-09-12"
+    },
+    {
+      "x": -0.888,
+      "y": 0.702,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-02-21"
+    },
+    {
+      "x": 1.536,
+      "y": -0.525,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-07-25"
+    },
+    {
+      "x": -0.232,
+      "y": 1.302,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-11-22"
+    },
+    {
+      "x": -0.881,
+      "y": 0.699,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-11-07"
+    },
+    {
+      "x": 2.241,
+      "y": 0.26,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-05-16"
+    },
+    {
+      "x": 0.937,
+      "y": -1.326,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-05-16"
+    },
+    {
+      "x": 1.031,
+      "y": 0.289,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-04-15"
+    },
+    {
+      "x": -0.401,
+      "y": 1.181,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-02-28"
+    },
+    {
+      "x": -1.863,
+      "y": 1.281,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-01-02"
+    },
+    {
+      "x": 1.92,
+      "y": 0.585,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-04-23"
+    },
+    {
+      "x": -1.316,
+      "y": 1.595,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-12-14"
+    },
+    {
+      "x": 2.114,
+      "y": -0.609,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-05-16"
+    },
+    {
+      "x": 0.673,
+      "y": -0.299,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-08-22"
+    },
+    {
+      "x": 0.239,
+      "y": 0.09,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-09-20"
+    },
+    {
+      "x": -1.78,
+      "y": 1.565,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-16"
+    },
+    {
+      "x": 1.275,
+      "y": -0.834,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-06-23"
+    },
+    {
+      "x": -2.2,
+      "y": 0.997,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2023-12-15"
+    },
+    {
+      "x": -0.831,
+      "y": 1.139,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-02-01"
+    },
+    {
+      "x": 0.828,
+      "y": -0.802,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-08-06"
+    },
+    {
+      "x": -0.553,
+      "y": 0.095,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-10-21"
+    },
+    {
+      "x": -0.993,
+      "y": 0.538,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-01-05"
+    },
+    {
+      "x": -1.315,
+      "y": 1.549,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-12-09"
+    },
+    {
+      "x": 0.589,
+      "y": 0.674,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-17"
+    },
+    {
+      "x": -0.412,
+      "y": -1.355,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-09-18"
+    },
+    {
+      "x": -0.02,
+      "y": -1.841,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-07-19"
+    },
+    {
+      "x": -1.43,
+      "y": 1.588,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-11-30"
+    },
+    {
+      "x": 1.95,
+      "y": -0.5,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-06-16"
+    },
+    {
+      "x": 0.696,
+      "y": -1.154,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-07-10"
+    },
+    {
+      "x": 1.961,
+      "y": 0.316,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-05-26"
+    },
+    {
+      "x": 0.189,
+      "y": -0.848,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-09-25"
+    },
+    {
+      "x": 0.996,
+      "y": -1.142,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-28"
+    },
+    {
+      "x": 0.251,
+      "y": -1.101,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-03-29"
+    },
+    {
+      "x": -0.398,
+      "y": 1.613,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-02-29"
+    },
+    {
+      "x": -1.241,
+      "y": 1.143,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-12-06"
+    },
+    {
+      "x": 2.791,
+      "y": 0.148,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-05-26"
+    },
+    {
+      "x": -0.119,
+      "y": -0.543,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-08-19"
+    },
+    {
+      "x": -1.166,
+      "y": 1.132,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-12-21"
+    },
+    {
+      "x": -1.766,
+      "y": -1.343,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2026-03-18"
+    },
+    {
+      "x": -2.074,
+      "y": 1.31,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-01-04"
+    },
+    {
+      "x": -2.125,
+      "y": 0.865,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-12-26"
+    },
+    {
+      "x": -1.995,
+      "y": 1.332,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-29"
+    },
+    {
+      "x": 2.011,
+      "y": -0.162,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-06-14"
+    },
+    {
+      "x": 0.244,
+      "y": 0.551,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-03-08"
+    },
+    {
+      "x": -0.273,
+      "y": 0.474,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-11-20"
+    },
+    {
+      "x": -0.578,
+      "y": 0.755,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-02-20"
+    },
+    {
+      "x": -1.585,
+      "y": 0.988,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-24"
+    },
+    {
+      "x": -1.483,
+      "y": 0.924,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-12-02"
+    },
+    {
+      "x": -2.533,
+      "y": -2.999,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-08-30"
+    },
+    {
+      "x": -0.304,
+      "y": -0.957,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-07-14"
+    },
+    {
+      "x": 0.554,
+      "y": -0.003,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-09-11"
+    },
+    {
+      "x": 2.081,
+      "y": 0.013,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-06-06"
+    },
+    {
+      "x": -2.066,
+      "y": 1.547,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-21"
+    },
+    {
+      "x": -2.296,
+      "y": 1.18,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-01-11"
+    },
+    {
+      "x": 0.261,
+      "y": 0.409,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-10-20"
+    },
+    {
+      "x": 2.008,
+      "y": 0.983,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-04-11"
+    },
+    {
+      "x": 2.927,
+      "y": 0.328,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-05-28"
+    },
+    {
+      "x": -1.126,
+      "y": 1.089,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-01-30"
+    },
+    {
+      "x": 1.467,
+      "y": -0.696,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-08-26"
+    },
+    {
+      "x": 1.527,
+      "y": -0.751,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-08-11"
+    },
+    {
+      "x": 0.916,
+      "y": 0.56,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-03-26"
+    },
+    {
+      "x": -0.878,
+      "y": 0.531,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-02-13"
+    },
+    {
+      "x": 1.034,
+      "y": -0.231,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-09-24"
+    },
+    {
+      "x": 0.305,
+      "y": 1.677,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-03-10"
+    },
+    {
+      "x": 0.703,
+      "y": 0.773,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-10-15"
+    },
+    {
+      "x": 0.491,
+      "y": -0.313,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-08-28"
+    },
+    {
+      "x": 1.009,
+      "y": -0.781,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-28"
+    },
+    {
+      "x": 1.408,
+      "y": 0.718,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-04-04"
+    },
+    {
+      "x": -0.964,
+      "y": -0.864,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-08-21"
+    },
+    {
+      "x": 0.129,
+      "y": -1.096,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-07-05"
+    },
+    {
+      "x": 0.284,
+      "y": 0.169,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-09-26"
+    },
+    {
+      "x": -0.259,
+      "y": 0.277,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-04-01"
+    },
+    {
+      "x": -0.523,
+      "y": -0.567,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-10-09"
+    },
+    {
+      "x": -0.034,
+      "y": 0.876,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-11-03"
+    },
+    {
+      "x": -0.29,
+      "y": -0.963,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-10-10"
+    },
+    {
+      "x": -0.456,
+      "y": 0.827,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-01-19"
+    },
+    {
+      "x": 0.283,
+      "y": 0.414,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-03-15"
+    },
+    {
+      "x": 0.678,
+      "y": 1.045,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-23"
+    },
+    {
+      "x": 1.868,
+      "y": 0.475,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-05-13"
+    },
+    {
+      "x": -0.405,
+      "y": 0.802,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-11-16"
+    },
+    {
+      "x": -0.039,
+      "y": -1.62,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-06-16"
+    },
+    {
+      "x": 0.051,
+      "y": 0.649,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-10-15"
+    },
+    {
+      "x": 1.278,
+      "y": -0.652,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-05-14"
+    },
+    {
+      "x": -0.613,
+      "y": -0.07,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-11-27"
+    },
+    {
+      "x": 0.772,
+      "y": -0.714,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-09-13"
+    },
+    {
+      "x": 1.844,
+      "y": 0.142,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-06-04"
+    },
+    {
+      "x": -2.437,
+      "y": -2.086,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-04-02"
+    },
+    {
+      "x": 0.092,
+      "y": 0.783,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-03-18"
+    },
+    {
+      "x": -2.64,
+      "y": -1.31,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-08-02"
+    },
+    {
+      "x": -1.077,
+      "y": -3.093,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-08-19"
+    },
+    {
+      "x": -1.629,
+      "y": 1.025,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2023-12-01"
+    },
+    {
+      "x": -0.017,
+      "y": 0.611,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-10-13"
+    },
+    {
+      "x": 2.05,
+      "y": -0.054,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-06-06"
+    },
+    {
+      "x": -0.646,
+      "y": 0.639,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-11-12"
+    },
+    {
+      "x": 1.136,
+      "y": -1.014,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-06-16"
+    },
+    {
+      "x": -0.712,
+      "y": 1.211,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-02-07"
+    },
+    {
+      "x": 0.184,
+      "y": -0.007,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-09-21"
+    },
+    {
+      "x": 0.992,
+      "y": 0.331,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-04-05"
+    },
+    {
+      "x": -0.082,
+      "y": 0.519,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-10-29"
+    },
+    {
+      "x": -0.917,
+      "y": -1.431,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2024-06-21"
+    },
+    {
+      "x": 2.472,
+      "y": 1.007,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-04-25"
+    },
+    {
+      "x": 0.571,
+      "y": 0.214,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-09-18"
+    },
+    {
+      "x": -0.57,
+      "y": 0.556,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-02-18"
+    },
+    {
+      "x": 2.46,
+      "y": 0.972,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-05-08"
+    },
+    {
+      "x": 1.264,
+      "y": -0.137,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-06-22"
+    },
+    {
+      "x": 2.246,
+      "y": 0.346,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-04-08"
+    },
+    {
+      "x": -1.47,
+      "y": 0.997,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-11-18"
+    },
+    {
+      "x": 2.815,
+      "y": 0.062,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-21"
+    },
+    {
+      "x": 1.748,
+      "y": -0.323,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-04-22"
+    },
+    {
+      "x": 0.91,
+      "y": -0.503,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-09-21"
+    },
+    {
+      "x": 2.323,
+      "y": 0.335,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-13"
+    },
+    {
+      "x": -0.912,
+      "y": -1.616,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-09-08"
+    },
+    {
+      "x": 0.09,
+      "y": -0.416,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-03-03"
+    },
+    {
+      "x": -0.38,
+      "y": 0.447,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-12-08"
+    },
+    {
+      "x": 1.768,
+      "y": -0.208,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-06-02"
+    },
+    {
+      "x": 1.568,
+      "y": -0.465,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-07-22"
+    },
+    {
+      "x": 1.095,
+      "y": -0.059,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-05-03"
+    },
+    {
+      "x": -2.676,
+      "y": -4.103,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-08-01"
+    },
+    {
+      "x": -0.37,
+      "y": 0.145,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-10-13"
+    },
+    {
+      "x": -1.122,
+      "y": -1.622,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-06-25"
+    },
+    {
+      "x": -0.921,
+      "y": -2.498,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-10-04"
+    },
+    {
+      "x": -1.154,
+      "y": 1.506,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-12"
+    },
+    {
+      "x": 0.719,
+      "y": -0.869,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-07-13"
+    },
+    {
+      "x": -2.271,
+      "y": -1.744,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-10-06"
+    },
+    {
+      "x": -1.538,
+      "y": 1.269,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-01-09"
+    },
+    {
+      "x": -0.75,
+      "y": 0.513,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-03-17"
+    },
+    {
+      "x": -3.067,
+      "y": -1.392,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-03-14"
+    },
+    {
+      "x": -0.037,
+      "y": 0.938,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-01-27"
+    },
+    {
+      "x": 0.065,
+      "y": -0.499,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-08-14"
+    },
+    {
+      "x": 0.479,
+      "y": 0.201,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-09"
+    },
+    {
+      "x": 2.047,
+      "y": 0.877,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-05-13"
+    },
+    {
+      "x": -0.699,
+      "y": 0.564,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-11-14"
+    },
+    {
+      "x": -0.997,
+      "y": 1.891,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-15"
+    },
+    {
+      "x": 2.306,
+      "y": -0.049,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-06-08"
+    },
+    {
+      "x": -2.673,
+      "y": 1.088,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-01-10"
+    },
+    {
+      "x": -0.622,
+      "y": 0.412,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-03-11"
+    },
+    {
+      "x": -0.715,
+      "y": 0.519,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-12-13"
+    },
+    {
+      "x": -0.32,
+      "y": 0.658,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-01-23"
+    },
+    {
+      "x": -3.048,
+      "y": -4.083,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2025-09-02"
+    },
+    {
+      "x": 0.026,
+      "y": 1.757,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-02-09"
+    },
+    {
+      "x": 0.846,
+      "y": -1.317,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-06-03"
+    },
+    {
+      "x": -0.658,
+      "y": -1.918,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-05-24"
+    },
+    {
+      "x": -2.029,
+      "y": 1.547,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-10"
+    },
+    {
+      "x": 0.538,
+      "y": -0.209,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-02"
+    },
+    {
+      "x": 0.071,
+      "y": 0.768,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-10-31"
+    },
+    {
+      "x": -1.773,
+      "y": 1.646,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-01-15"
+    },
+    {
+      "x": -3.041,
+      "y": -0.059,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-01-04"
+    },
+    {
+      "x": 1.672,
+      "y": 1.332,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-04-08"
+    },
+    {
+      "x": 1.239,
+      "y": -0.593,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-07-19"
+    },
+    {
+      "x": -1.529,
+      "y": 0.912,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-11-21"
+    },
+    {
+      "x": -1.382,
+      "y": 1.567,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-12-07"
+    },
+    {
+      "x": -0.017,
+      "y": 1.497,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-11-12"
+    },
+    {
+      "x": 2.186,
+      "y": 0.882,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-05-20"
+    },
+    {
+      "x": -2.202,
+      "y": 1.123,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-01-02"
+    },
+    {
+      "x": 0.071,
+      "y": 0.267,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-09-29"
+    },
+    {
+      "x": -3.351,
+      "y": -3.407,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2024-08-17"
+    },
+    {
+      "x": 2.303,
+      "y": 0.097,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-05-29"
+    },
+    {
+      "x": 0.193,
+      "y": 0.584,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-02-28"
+    },
+    {
+      "x": -0.343,
+      "y": 1.048,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-02-18"
+    },
+    {
+      "x": -2.147,
+      "y": 1.382,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-11"
+    },
+    {
+      "x": 2.209,
+      "y": 0.112,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-04-20"
+    },
+    {
+      "x": 1.019,
+      "y": -0.941,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-05-05"
+    },
+    {
+      "x": 1.116,
+      "y": 0.971,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-03-20"
+    },
+    {
+      "x": 2.458,
+      "y": -0.253,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-06-08"
+    },
+    {
+      "x": -1.159,
+      "y": 1.578,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-18"
+    },
+    {
+      "x": 1.531,
+      "y": -0.67,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-07-26"
+    },
+    {
+      "x": 0.294,
+      "y": -2.046,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2026-08-01"
+    },
+    {
+      "x": 0.686,
+      "y": 0.406,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-09-29"
+    },
+    {
+      "x": -1.186,
+      "y": 0.926,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-12-01"
+    },
+    {
+      "x": 1.092,
+      "y": -0.224,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-09-22"
+    },
+    {
+      "x": -0.475,
+      "y": 0.902,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-02-19"
+    },
+    {
+      "x": -2.494,
+      "y": -0.737,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2024-03-10"
+    },
+    {
+      "x": 2.06,
+      "y": 0.24,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-05-05"
+    },
+    {
+      "x": -0.646,
+      "y": 0.076,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-02-07"
+    },
+    {
+      "x": -2.513,
+      "y": -2.987,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-03-11"
+    },
+    {
+      "x": -1.09,
+      "y": -1.64,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-08-16"
+    },
+    {
+      "x": -0.852,
+      "y": 0.136,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-03-11"
+    },
+    {
+      "x": -1.72,
+      "y": -1.956,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-07-23"
+    },
+    {
+      "x": -1.331,
+      "y": 0.785,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-11-15"
+    },
+    {
+      "x": -1.014,
+      "y": 0.476,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-11-02"
+    },
+    {
+      "x": -0.397,
+      "y": 0.012,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-02-15"
+    },
+    {
+      "x": 0.195,
+      "y": 0.555,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-10-12"
+    },
+    {
+      "x": -0.839,
+      "y": -0.305,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-04-13"
+    },
+    {
+      "x": 2.197,
+      "y": 0.012,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-05-30"
+    },
+    {
+      "x": -0.866,
+      "y": -1.687,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-08-12"
+    },
+    {
+      "x": 0.867,
+      "y": -0.531,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-08-28"
+    },
+    {
+      "x": 2.686,
+      "y": 0.075,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-18"
+    },
+    {
+      "x": 0.715,
+      "y": -1.279,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-07-14"
+    },
+    {
+      "x": -1.717,
+      "y": 1.657,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-01-12"
+    },
+    {
+      "x": -0.726,
+      "y": -0.822,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-09-24"
+    },
+    {
+      "x": 0.038,
+      "y": -1.678,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-08-13"
+    },
+    {
+      "x": 0.811,
+      "y": 0.089,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-03-31"
+    },
+    {
+      "x": 0.964,
+      "y": 0.853,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-10-13"
+    },
+    {
+      "x": -1.778,
+      "y": 0.876,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-02"
+    },
+    {
+      "x": -1.9,
+      "y": 1.264,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-12-24"
+    },
+    {
+      "x": -3.422,
+      "y": -3.292,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2024-08-29"
+    },
+    {
+      "x": -0.016,
+      "y": -2.034,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-07-30"
+    },
+    {
+      "x": -0.316,
+      "y": 0.841,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-03-07"
+    },
+    {
+      "x": -0.536,
+      "y": -1.851,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-06-30"
+    },
+    {
+      "x": 0.021,
+      "y": 0.647,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-03-02"
+    },
+    {
+      "x": -0.425,
+      "y": 1.232,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-02-12"
+    },
+    {
+      "x": 0.394,
+      "y": -0.952,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-08-19"
+    },
+    {
+      "x": 0.018,
+      "y": 1.32,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-03-06"
+    },
+    {
+      "x": 0.838,
+      "y": 1.022,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-03-30"
+    },
+    {
+      "x": 0.411,
+      "y": -2.047,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-07-15"
+    },
+    {
+      "x": -0.891,
+      "y": 1.59,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-01-16"
+    },
+    {
+      "x": -1.003,
+      "y": 0.459,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-12-25"
+    },
+    {
+      "x": 0.293,
+      "y": -0.72,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-09-18"
+    },
+    {
+      "x": -0.339,
+      "y": -2.018,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2025-08-24"
+    },
+    {
+      "x": -0.193,
+      "y": 0.027,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-10-13"
+    },
+    {
+      "x": -0.837,
+      "y": -2.993,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-05"
+    },
+    {
+      "x": 2.3,
+      "y": 0.017,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-05-15"
+    },
+    {
+      "x": -0.629,
+      "y": -3.01,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-07-23"
+    },
+    {
+      "x": -2.211,
+      "y": 1.22,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-02-18"
+    },
+    {
+      "x": 1.847,
+      "y": 0.967,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-04-05"
+    },
+    {
+      "x": -1.649,
+      "y": 1.465,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-01-09"
+    },
+    {
+      "x": 0.669,
+      "y": -0.982,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-07-26"
+    },
+    {
+      "x": 1.446,
+      "y": -0.121,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-03-27"
+    },
+    {
+      "x": 0.346,
+      "y": 0.734,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-10-10"
+    },
+    {
+      "x": 1.514,
+      "y": -0.749,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-05-21"
+    },
+    {
+      "x": 1.029,
+      "y": -0.934,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-07-10"
+    },
+    {
+      "x": -3.291,
+      "y": -0.193,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-30"
+    },
+    {
+      "x": 0.144,
+      "y": -0.941,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-09-23"
+    },
+    {
+      "x": -0.202,
+      "y": 1.947,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-01-27"
+    },
+    {
+      "x": -1.667,
+      "y": -2.077,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2025-09-08"
+    },
+    {
+      "x": -1.575,
+      "y": -0.863,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-12-31"
+    },
+    {
+      "x": -0.638,
+      "y": -1.288,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-09-14"
+    },
+    {
+      "x": 0.417,
+      "y": 0.31,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-11-06"
+    },
+    {
+      "x": -0.07,
+      "y": -1.081,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-06-05"
+    },
+    {
+      "x": 0.428,
+      "y": -0.305,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-09-04"
+    },
+    {
+      "x": -0.913,
+      "y": 1.575,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-12-17"
+    },
+    {
+      "x": -0.04,
+      "y": 1.758,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-03-06"
+    },
+    {
+      "x": 1.599,
+      "y": -0.872,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-07-02"
+    },
+    {
+      "x": 0.276,
+      "y": 0.544,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-10-24"
+    },
+    {
+      "x": 1.103,
+      "y": -1.167,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-05-01"
+    },
+    {
+      "x": 1.086,
+      "y": 0.611,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-04-03"
+    },
+    {
+      "x": -0.709,
+      "y": 1.257,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-11-18"
+    },
+    {
+      "x": 0.811,
+      "y": -0.774,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-11"
+    },
+    {
+      "x": -0.415,
+      "y": 1.37,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-02-25"
+    },
+    {
+      "x": -0.407,
+      "y": 0.39,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-10-09"
+    },
+    {
+      "x": 2.395,
+      "y": -0.269,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-05-25"
+    },
+    {
+      "x": -0.757,
+      "y": -0.45,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-10-14"
+    },
+    {
+      "x": 0.448,
+      "y": 0.736,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-03-29"
+    },
+    {
+      "x": 0.977,
+      "y": -0.841,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-07-16"
+    },
+    {
+      "x": -1.419,
+      "y": 1.409,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2023-12-06"
+    },
+    {
+      "x": 0.81,
+      "y": -0.388,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-09-10"
+    },
+    {
+      "x": 0.926,
+      "y": 0.245,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-03-30"
+    },
+    {
+      "x": 0.909,
+      "y": -1.178,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-05-06"
+    },
+    {
+      "x": 1.14,
+      "y": 0.889,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-04-03"
+    },
+    {
+      "x": -0.372,
+      "y": -2.166,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-07-05"
+    },
+    {
+      "x": 0.046,
+      "y": 0.339,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-02-07"
+    },
+    {
+      "x": 0.927,
+      "y": -0.272,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-08-24"
+    },
+    {
+      "x": 1.615,
+      "y": 0.919,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-04-02"
+    },
+    {
+      "x": -2.617,
+      "y": 1.289,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-01-08"
+    },
+    {
+      "x": 0.485,
+      "y": -1.612,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-06-15"
+    },
+    {
+      "x": -1.788,
+      "y": 1.675,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-10"
+    },
+    {
+      "x": -0.966,
+      "y": -1.343,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-08-27"
+    },
+    {
+      "x": -1.196,
+      "y": 1.072,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-11-19"
+    },
+    {
+      "x": 2.638,
+      "y": 0.524,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-05-21"
+    },
+    {
+      "x": 0.777,
+      "y": -0.448,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-08-22"
+    },
+    {
+      "x": 0.093,
+      "y": -1.963,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2025-07-25"
+    },
+    {
+      "x": -1.96,
+      "y": -3.197,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-07-22"
+    },
+    {
+      "x": -0.214,
+      "y": 0.635,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-11-25"
+    },
+    {
+      "x": 1.555,
+      "y": 0.157,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-05-12"
+    },
+    {
+      "x": -0.951,
+      "y": 0.868,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-02-17"
+    },
+    {
+      "x": -0.283,
+      "y": 1.028,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-02-17"
+    },
+    {
+      "x": 0.787,
+      "y": -1.425,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-06-03"
+    },
+    {
+      "x": -0.439,
+      "y": 0.568,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-10-19"
+    },
+    {
+      "x": 1.45,
+      "y": 0.156,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-18"
+    },
+    {
+      "x": 1.667,
+      "y": -0.587,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-06-19"
+    },
+    {
+      "x": -0.737,
+      "y": 0.723,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-11-08"
+    },
+    {
+      "x": 1.582,
+      "y": 0.556,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-04-18"
+    },
+    {
+      "x": 1.65,
+      "y": -0.618,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-06-30"
+    },
+    {
+      "x": -0.369,
+      "y": 1.245,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-02-19"
+    },
+    {
+      "x": 0.518,
+      "y": -1.611,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-07-26"
+    },
+    {
+      "x": 0.568,
+      "y": -0.273,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-09-12"
+    },
+    {
+      "x": 0.259,
+      "y": 1.405,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-02-15"
+    },
+    {
+      "x": -1.552,
+      "y": 0.794,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-01-24"
+    },
+    {
+      "x": 2.398,
+      "y": 0.482,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-05-25"
+    },
+    {
+      "x": -1.647,
+      "y": -0.011,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-02-04"
+    },
+    {
+      "x": -1.21,
+      "y": -1.938,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2024-08-01"
+    },
+    {
+      "x": -1.054,
+      "y": -1.708,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-08-20"
+    },
+    {
+      "x": -1.95,
+      "y": 1.494,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-16"
+    },
+    {
+      "x": 1.808,
+      "y": -0.864,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-06-27"
+    },
+    {
+      "x": 2.58,
+      "y": 0.025,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-06-09"
+    },
+    {
+      "x": -2.248,
+      "y": -3.192,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-09-27"
+    },
+    {
+      "x": -0.662,
+      "y": -1.428,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-07-22"
+    },
+    {
+      "x": -2.4,
+      "y": 1.27,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-01-10"
+    },
+    {
+      "x": -1.212,
+      "y": 1.382,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-12-06"
+    },
+    {
+      "x": -2.57,
+      "y": -1.319,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2026-01-22"
+    },
+    {
+      "x": 2.086,
+      "y": 0.634,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-05-09"
+    },
+    {
+      "x": -2.006,
+      "y": -1.745,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2024-04-14"
+    },
+    {
+      "x": -0.884,
+      "y": 0.946,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-02-28"
+    },
+    {
+      "x": -2.004,
+      "y": 1.364,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-01-07"
+    },
+    {
+      "x": 0.747,
+      "y": 0.655,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-10-22"
+    },
+    {
+      "x": 1.354,
+      "y": 1.32,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-03-07"
+    },
+    {
+      "x": -1.009,
+      "y": 0.87,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-02-06"
+    },
+    {
+      "x": -1.16,
+      "y": 1.639,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2023-12-24"
+    },
+    {
+      "x": 1.64,
+      "y": -0.431,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-07-05"
+    },
+    {
+      "x": 0.929,
+      "y": -0.637,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-07-26"
+    },
+    {
+      "x": 0.637,
+      "y": -1.849,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-06-23"
+    },
+    {
+      "x": 0.778,
+      "y": -1.0,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-23"
+    },
+    {
+      "x": 2.576,
+      "y": 0.811,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-05-07"
+    },
+    {
+      "x": -0.182,
+      "y": -1.342,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-06-20"
+    },
+    {
+      "x": -0.041,
+      "y": 1.444,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-11-10"
+    },
+    {
+      "x": 0.669,
+      "y": -0.775,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-04-05"
+    },
+    {
+      "x": -0.013,
+      "y": 0.452,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-11-15"
+    },
+    {
+      "x": -0.003,
+      "y": 1.036,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-03-06"
+    },
+    {
+      "x": 1.747,
+      "y": 0.366,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-06-05"
+    },
+    {
+      "x": 0.01,
+      "y": 0.761,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-11-08"
+    },
+    {
+      "x": -1.004,
+      "y": 1.792,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-01-14"
+    },
+    {
+      "x": -0.374,
+      "y": 1.667,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-02-15"
+    },
+    {
+      "x": -0.928,
+      "y": 0.781,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-01-05"
+    },
+    {
+      "x": 0.87,
+      "y": 0.196,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-10-24"
+    },
+    {
+      "x": 2.029,
+      "y": -0.551,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-06-01"
+    },
+    {
+      "x": 1.472,
+      "y": 0.454,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-04-18"
+    },
+    {
+      "x": 1.648,
+      "y": 0.352,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-09-22"
+    },
+    {
+      "x": -1.03,
+      "y": -1.693,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-08-14"
+    },
+    {
+      "x": -1.202,
+      "y": -0.701,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-03-12"
+    },
+    {
+      "x": -0.611,
+      "y": -0.482,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-03-02"
+    },
+    {
+      "x": 1.115,
+      "y": 0.719,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-03-21"
+    },
+    {
+      "x": 0.377,
+      "y": -0.496,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-09-16"
+    },
+    {
+      "x": -0.178,
+      "y": -0.678,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-09-24"
+    },
+    {
+      "x": 0.893,
+      "y": -1.313,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-07-17"
+    },
+    {
+      "x": 1.413,
+      "y": 0.0,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-06"
+    },
+    {
+      "x": -1.013,
+      "y": -2.047,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-09-28"
+    },
+    {
+      "x": -0.965,
+      "y": 1.921,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-28"
+    },
+    {
+      "x": 2.47,
+      "y": -0.12,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-06-12"
+    },
+    {
+      "x": 1.286,
+      "y": -0.946,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-05-14"
+    },
+    {
+      "x": 2.94,
+      "y": 0.907,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-04-27"
+    },
+    {
+      "x": 2.757,
+      "y": 0.838,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-04-16"
+    },
+    {
+      "x": -1.615,
+      "y": 0.977,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-01-20"
+    },
+    {
+      "x": 1.221,
+      "y": 1.216,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-03-06"
+    },
+    {
+      "x": 2.405,
+      "y": 0.459,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-04-24"
+    },
+    {
+      "x": -1.569,
+      "y": 1.432,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-01-26"
+    },
+    {
+      "x": 0.631,
+      "y": -0.601,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-08-22"
+    },
+    {
+      "x": -1.723,
+      "y": 1.386,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-01-17"
+    },
+    {
+      "x": -1.396,
+      "y": -2.696,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2024-08-29"
+    },
+    {
+      "x": -0.284,
+      "y": -1.118,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-07-16"
+    },
+    {
+      "x": 0.534,
+      "y": -0.456,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-08-25"
+    },
+    {
+      "x": 0.488,
+      "y": 1.068,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-04"
+    },
+    {
+      "x": 2.347,
+      "y": 0.747,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-05-18"
+    },
+    {
+      "x": 1.063,
+      "y": -0.394,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-27"
+    },
+    {
+      "x": 0.772,
+      "y": 0.047,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-10-26"
+    },
+    {
+      "x": 0.937,
+      "y": -0.882,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-06-01"
+    },
+    {
+      "x": 0.957,
+      "y": -0.742,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-20"
+    },
+    {
+      "x": 1.803,
+      "y": 0.671,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-04-05"
+    },
+    {
+      "x": 0.128,
+      "y": 0.936,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-03-07"
+    },
+    {
+      "x": -2.055,
+      "y": 1.336,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-20"
+    },
+    {
+      "x": -4.956,
+      "y": -2.349,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-03-01"
+    },
+    {
+      "x": -0.232,
+      "y": -1.371,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2024-09-04"
+    },
+    {
+      "x": 0.497,
+      "y": -0.253,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-10-16"
+    },
+    {
+      "x": -0.373,
+      "y": 0.604,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-10-23"
+    },
+    {
+      "x": 1.391,
+      "y": -0.515,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-01"
+    },
+    {
+      "x": -1.522,
+      "y": -0.008,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-02-17"
+    },
+    {
+      "x": 0.578,
+      "y": -0.665,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-29"
+    },
+    {
+      "x": 1.012,
+      "y": 0.796,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-09-27"
+    },
+    {
+      "x": 0.731,
+      "y": -0.231,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-03-20"
+    },
+    {
+      "x": -0.062,
+      "y": -1.705,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-06-18"
+    },
+    {
+      "x": 0.35,
+      "y": -2.701,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2024-07-12"
+    },
+    {
+      "x": -1.294,
+      "y": 0.884,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-02-21"
+    },
+    {
+      "x": -2.718,
+      "y": 1.404,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-01-16"
+    },
+    {
+      "x": 0.397,
+      "y": -0.646,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-11"
+    },
+    {
+      "x": -2.176,
+      "y": 1.413,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-01-10"
+    },
+    {
+      "x": 0.344,
+      "y": 0.765,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-03-15"
+    },
+    {
+      "x": -0.153,
+      "y": -2.153,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-05-31"
+    },
+    {
+      "x": -1.615,
+      "y": 0.867,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-11-21"
+    },
+    {
+      "x": 1.653,
+      "y": 0.396,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-14"
+    },
+    {
+      "x": 0.509,
+      "y": 0.13,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-10-01"
+    },
+    {
+      "x": 0.5,
+      "y": -0.025,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-10-29"
+    },
+    {
+      "x": 2.497,
+      "y": 0.82,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-05-17"
+    },
+    {
+      "x": 1.425,
+      "y": -0.897,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-06-26"
+    },
+    {
+      "x": 0.877,
+      "y": -1.7,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-07-01"
+    },
+    {
+      "x": 0.72,
+      "y": 0.861,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-10-28"
+    },
+    {
+      "x": -0.27,
+      "y": 0.845,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-11-05"
+    },
+    {
+      "x": 1.563,
+      "y": 0.341,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-20"
+    },
+    {
+      "x": -1.339,
+      "y": 1.624,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-01-13"
+    },
+    {
+      "x": -1.278,
+      "y": 0.893,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-12-04"
+    },
+    {
+      "x": -0.645,
+      "y": -1.188,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-09-14"
+    },
+    {
+      "x": -0.271,
+      "y": 0.677,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-10-26"
+    },
+    {
+      "x": 0.65,
+      "y": 0.099,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-10-13"
+    },
+    {
+      "x": -2.188,
+      "y": -3.065,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-08-17"
+    },
+    {
+      "x": -0.344,
+      "y": 0.753,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-10-22"
+    },
+    {
+      "x": 2.024,
+      "y": -0.193,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-04-29"
+    },
+    {
+      "x": 1.762,
+      "y": -0.386,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-28"
+    },
+    {
+      "x": -0.838,
+      "y": 1.366,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-01-31"
+    },
+    {
+      "x": 0.908,
+      "y": -1.589,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-07-29"
+    },
+    {
+      "x": 0.836,
+      "y": 0.891,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-03-10"
+    },
+    {
+      "x": -0.775,
+      "y": -2.985,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-06-13"
+    },
+    {
+      "x": -1.858,
+      "y": 1.12,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-01-17"
+    },
+    {
+      "x": -0.437,
+      "y": 0.193,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-10-15"
+    },
+    {
+      "x": -2.423,
+      "y": -3.182,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-08"
+    },
+    {
+      "x": 0.327,
+      "y": -0.737,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-06-04"
+    },
+    {
+      "x": 0.659,
+      "y": -0.338,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-09-27"
+    },
+    {
+      "x": -1.571,
+      "y": 1.078,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-01-20"
+    },
+    {
+      "x": -0.247,
+      "y": 0.584,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-11-03"
+    },
+    {
+      "x": 2.57,
+      "y": 0.486,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-12"
+    },
+    {
+      "x": 0.254,
+      "y": 0.152,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-04-16"
+    },
+    {
+      "x": 0.502,
+      "y": 0.467,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-10-14"
+    },
+    {
+      "x": 0.836,
+      "y": 1.202,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-02-16"
+    },
+    {
+      "x": -3.259,
+      "y": 1.154,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-01-02"
+    },
+    {
+      "x": -0.173,
+      "y": 1.437,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-02-10"
+    },
+    {
+      "x": 1.248,
+      "y": -0.931,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-05-03"
+    },
+    {
+      "x": -1.06,
+      "y": 2.069,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-01-10"
+    },
+    {
+      "x": 0.225,
+      "y": -0.898,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-08-28"
+    },
+    {
+      "x": 0.29,
+      "y": 0.259,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-10-07"
+    },
+    {
+      "x": 0.332,
+      "y": -0.901,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-03"
+    },
+    {
+      "x": -0.859,
+      "y": 1.627,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2023-12-08"
+    },
+    {
+      "x": 0.427,
+      "y": 0.728,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-03-21"
+    },
+    {
+      "x": -0.781,
+      "y": -1.584,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-08-25"
+    },
+    {
+      "x": 0.755,
+      "y": -0.261,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-09-28"
+    },
+    {
+      "x": 0.342,
+      "y": 1.144,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-03-03"
+    },
+    {
+      "x": 0.194,
+      "y": -0.282,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-04-11"
+    },
+    {
+      "x": 0.453,
+      "y": -0.766,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-07-18"
+    },
+    {
+      "x": 1.518,
+      "y": -0.478,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-07-09"
+    },
+    {
+      "x": -0.637,
+      "y": 0.704,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-01-01"
+    },
+    {
+      "x": 2.542,
+      "y": -0.256,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-05-22"
+    },
+    {
+      "x": 0.449,
+      "y": -1.316,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-06-04"
+    },
+    {
+      "x": 0.026,
+      "y": -1.811,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-08-02"
+    },
+    {
+      "x": -1.799,
+      "y": -2.577,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-07-06"
+    },
+    {
+      "x": -0.553,
+      "y": -2.207,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-09-10"
+    },
+    {
+      "x": -1.551,
+      "y": -2.721,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2025-08-24"
+    },
+    {
+      "x": -0.288,
+      "y": 1.194,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-11-03"
+    },
+    {
+      "x": -1.043,
+      "y": 1.022,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-02-27"
+    },
+    {
+      "x": 0.329,
+      "y": -1.113,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-05-25"
+    },
+    {
+      "x": 2.231,
+      "y": 0.035,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-05-26"
+    },
+    {
+      "x": -1.72,
+      "y": 1.288,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-01-04"
+    },
+    {
+      "x": 0.074,
+      "y": -1.64,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-06-17"
+    },
+    {
+      "x": -1.2,
+      "y": 1.374,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-01-13"
+    },
+    {
+      "x": -2.064,
+      "y": 1.392,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-01-18"
+    },
+    {
+      "x": -0.113,
+      "y": 1.371,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-02-17"
+    },
+    {
+      "x": 0.159,
+      "y": 0.959,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-03-05"
+    },
+    {
+      "x": 0.719,
+      "y": 0.499,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-11-05"
+    },
+    {
+      "x": -1.076,
+      "y": -1.161,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-10-04"
+    },
+    {
+      "x": 0.697,
+      "y": 0.356,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-09-23"
+    },
+    {
+      "x": -2.125,
+      "y": 1.193,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2023-12-29"
+    },
+    {
+      "x": -0.555,
+      "y": 0.215,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-11-26"
+    },
+    {
+      "x": -1.419,
+      "y": -2.0,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-08-31"
+    },
+    {
+      "x": -0.028,
+      "y": -0.903,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-09-17"
+    },
+    {
+      "x": -2.357,
+      "y": 0.523,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-03-21"
+    },
+    {
+      "x": 2.031,
+      "y": 0.312,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-05-16"
+    },
+    {
+      "x": -1.649,
+      "y": 1.288,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-12-14"
+    },
+    {
+      "x": 0.338,
+      "y": 0.805,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-10-31"
+    },
+    {
+      "x": -0.63,
+      "y": 1.758,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-07"
+    },
+    {
+      "x": -1.404,
+      "y": 1.196,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-11-24"
+    },
+    {
+      "x": 1.876,
+      "y": 0.292,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-06-09"
+    },
+    {
+      "x": -0.395,
+      "y": 0.668,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-11-11"
+    },
+    {
+      "x": 0.649,
+      "y": 0.476,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-03-13"
+    },
+    {
+      "x": -1.644,
+      "y": 1.236,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-06"
+    },
+    {
+      "x": -0.456,
+      "y": 1.506,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-11-22"
+    },
+    {
+      "x": -0.921,
+      "y": 0.524,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-10-30"
+    },
+    {
+      "x": -1.479,
+      "y": 1.009,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-02-11"
+    },
+    {
+      "x": 0.233,
+      "y": -1.041,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-07-06"
+    },
+    {
+      "x": 1.464,
+      "y": -0.763,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-04-27"
+    },
+    {
+      "x": -1.782,
+      "y": 1.119,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-11-26"
+    },
+    {
+      "x": -0.118,
+      "y": 0.597,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-02-25"
+    },
+    {
+      "x": -1.662,
+      "y": 1.015,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-11-22"
+    },
+    {
+      "x": 0.838,
+      "y": -0.886,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-07-11"
+    },
+    {
+      "x": 2.267,
+      "y": 0.182,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-04-15"
+    },
+    {
+      "x": -0.734,
+      "y": -2.201,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-09-07"
+    },
+    {
+      "x": -0.116,
+      "y": -0.203,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-11-07"
+    },
+    {
+      "x": -0.48,
+      "y": 0.961,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-01-10"
+    },
+    {
+      "x": -0.188,
+      "y": -1.074,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-08-25"
+    },
+    {
+      "x": 1.538,
+      "y": -0.31,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-07-09"
+    },
+    {
+      "x": 0.77,
+      "y": -0.144,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-09-29"
+    },
+    {
+      "x": 0.606,
+      "y": -0.939,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-08-26"
+    },
+    {
+      "x": -0.278,
+      "y": -1.307,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-09-15"
+    },
+    {
+      "x": 0.722,
+      "y": 0.91,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-10-25"
+    },
+    {
+      "x": -2.243,
+      "y": 1.393,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-01-22"
+    },
+    {
+      "x": -1.042,
+      "y": 1.714,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2023-12-20"
+    },
+    {
+      "x": -0.489,
+      "y": 1.417,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-02-01"
+    },
+    {
+      "x": 0.165,
+      "y": -1.181,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-09-10"
+    },
+    {
+      "x": 0.174,
+      "y": 0.455,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-10-07"
+    },
+    {
+      "x": -0.376,
+      "y": -1.68,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-09-16"
+    },
+    {
+      "x": 1.12,
+      "y": -0.649,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-04"
+    },
+    {
+      "x": -1.171,
+      "y": 1.466,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-01-03"
+    },
+    {
+      "x": 1.914,
+      "y": -0.395,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-06-28"
+    },
+    {
+      "x": -1.22,
+      "y": 1.215,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2023-12-23"
+    },
+    {
+      "x": 0.7,
+      "y": -1.267,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-06-16"
+    },
+    {
+      "x": -0.304,
+      "y": -2.122,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-09-30"
+    },
+    {
+      "x": -1.378,
+      "y": -3.153,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-07-31"
+    },
+    {
+      "x": 1.452,
+      "y": 1.081,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-04-09"
+    },
+    {
+      "x": -0.007,
+      "y": -0.864,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-09-30"
+    },
+    {
+      "x": 0.776,
+      "y": -0.629,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-08-25"
+    },
+    {
+      "x": 0.409,
+      "y": -0.901,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-08"
+    },
+    {
+      "x": 0.213,
+      "y": 0.167,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-11-05"
+    },
+    {
+      "x": -2.002,
+      "y": -0.112,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-02-11"
+    },
+    {
+      "x": 1.147,
+      "y": -0.831,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-08-14"
+    },
+    {
+      "x": 0.868,
+      "y": 0.549,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-04-08"
+    },
+    {
+      "x": -0.84,
+      "y": 0.383,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-12-14"
+    },
+    {
+      "x": -1.551,
+      "y": -3.537,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-07-23"
+    },
+    {
+      "x": -1.83,
+      "y": 0.594,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-01-23"
+    },
+    {
+      "x": -2.462,
+      "y": -1.405,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2024-08-06"
+    },
+    {
+      "x": 2.03,
+      "y": 0.399,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-04-30"
+    },
+    {
+      "x": 0.655,
+      "y": 1.176,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-02-28"
+    },
+    {
+      "x": -1.701,
+      "y": 0.832,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-01-01"
+    },
+    {
+      "x": 0.246,
+      "y": 1.104,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-03-23"
+    },
+    {
+      "x": 0.948,
+      "y": -0.571,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-08-27"
+    },
+    {
+      "x": -1.092,
+      "y": 0.489,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-11-06"
+    },
+    {
+      "x": -1.185,
+      "y": 1.632,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2023-12-15"
+    },
+    {
+      "x": -3.93,
+      "y": -0.651,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-01-22"
+    },
+    {
+      "x": 0.067,
+      "y": 0.953,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-02-20"
+    },
+    {
+      "x": -1.176,
+      "y": 1.364,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-02-02"
+    },
+    {
+      "x": -1.993,
+      "y": 1.226,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-01-28"
+    },
+    {
+      "x": 0.561,
+      "y": -1.206,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-07-10"
+    },
+    {
+      "x": -2.288,
+      "y": 0.433,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-26"
+    },
+    {
+      "x": -0.214,
+      "y": 0.584,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-11-04"
+    },
+    {
+      "x": 1.792,
+      "y": -0.04,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-05-25"
+    },
+    {
+      "x": 2.257,
+      "y": 0.423,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-05-18"
+    },
+    {
+      "x": -0.262,
+      "y": -2.426,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-07-10"
+    },
+    {
+      "x": 1.634,
+      "y": 0.203,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-03-30"
+    },
+    {
+      "x": -0.485,
+      "y": 1.228,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-11-12"
+    },
+    {
+      "x": 0.338,
+      "y": -0.037,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-11-01"
+    },
+    {
+      "x": -1.226,
+      "y": 0.615,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-02-27"
+    },
+    {
+      "x": -0.822,
+      "y": 0.67,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-02-22"
+    },
+    {
+      "x": 2.434,
+      "y": 0.961,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-05-07"
+    },
+    {
+      "x": 1.602,
+      "y": -0.407,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-05-22"
+    },
+    {
+      "x": 0.103,
+      "y": -0.58,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-10-10"
+    },
+    {
+      "x": -0.578,
+      "y": 0.846,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-11-05"
+    },
+    {
+      "x": -0.755,
+      "y": 0.641,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-12-29"
+    },
+    {
+      "x": -0.745,
+      "y": -0.582,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-09-29"
+    },
+    {
+      "x": -1.208,
+      "y": -2.605,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-06-21"
+    },
+    {
+      "x": 0.103,
+      "y": -1.943,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-08-04"
+    },
+    {
+      "x": -0.744,
+      "y": -3.496,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-08-02"
+    },
+    {
+      "x": 2.091,
+      "y": -0.142,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-05-19"
+    },
+    {
+      "x": 1.968,
+      "y": -0.156,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-05-17"
+    },
+    {
+      "x": 1.458,
+      "y": -0.05,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-05-13"
+    },
+    {
+      "x": -1.846,
+      "y": 1.522,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-17"
+    },
+    {
+      "x": -1.149,
+      "y": 1.394,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-12-12"
+    },
+    {
+      "x": 0.394,
+      "y": 0.519,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-19"
+    },
+    {
+      "x": 0.224,
+      "y": -0.181,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-09-25"
+    },
+    {
+      "x": 0.385,
+      "y": 0.364,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-10-05"
+    },
+    {
+      "x": 1.079,
+      "y": -0.874,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-04-13"
+    },
+    {
+      "x": 0.489,
+      "y": -0.416,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-27"
+    },
+    {
+      "x": 0.371,
+      "y": 1.145,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-05-03"
+    },
+    {
+      "x": 1.329,
+      "y": -0.938,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-07-11"
+    },
+    {
+      "x": -1.571,
+      "y": 1.662,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-27"
+    },
+    {
+      "x": 0.609,
+      "y": -0.247,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-05-07"
+    },
+    {
+      "x": -0.258,
+      "y": 0.704,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-03-28"
+    },
+    {
+      "x": 1.001,
+      "y": -0.233,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-09-22"
+    },
+    {
+      "x": 0.121,
+      "y": -1.249,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-09-03"
+    },
+    {
+      "x": 0.217,
+      "y": -1.871,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-08-05"
+    },
+    {
+      "x": -1.337,
+      "y": 1.354,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-01-04"
+    },
+    {
+      "x": -0.12,
+      "y": 1.853,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-11-18"
+    },
+    {
+      "x": 0.728,
+      "y": -0.472,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-09-11"
+    },
+    {
+      "x": -0.198,
+      "y": 1.024,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-12-05"
+    },
+    {
+      "x": 0.437,
+      "y": 1.022,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-11-07"
+    },
+    {
+      "x": 0.127,
+      "y": 0.633,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-03-28"
+    },
+    {
+      "x": 2.04,
+      "y": -0.395,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-06-14"
+    },
+    {
+      "x": -0.581,
+      "y": -0.735,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-03-30"
+    },
+    {
+      "x": 2.622,
+      "y": -0.035,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-17"
+    },
+    {
+      "x": -1.801,
+      "y": -1.067,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2026-03-21"
+    },
+    {
+      "x": -1.374,
+      "y": 0.342,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-01-26"
+    },
+    {
+      "x": 1.159,
+      "y": -0.491,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-08-10"
+    },
+    {
+      "x": 1.917,
+      "y": 0.53,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-05-20"
+    },
+    {
+      "x": 1.218,
+      "y": 0.577,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-04-04"
+    },
+    {
+      "x": -4.749,
+      "y": -2.792,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-03-02"
+    },
+    {
+      "x": -2.245,
+      "y": 1.304,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-03"
+    },
+    {
+      "x": -1.354,
+      "y": 0.934,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-12-05"
+    },
+    {
+      "x": 0.941,
+      "y": 0.079,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-10-20"
+    },
+    {
+      "x": -4.178,
+      "y": -2.395,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2025-01-05"
+    },
+    {
+      "x": -0.041,
+      "y": -0.343,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-12"
+    },
+    {
+      "x": 0.277,
+      "y": -0.594,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-08-15"
+    },
+    {
+      "x": -1.897,
+      "y": 1.259,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-01-01"
+    },
+    {
+      "x": 2.14,
+      "y": 0.619,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-04-19"
+    },
+    {
+      "x": 0.14,
+      "y": 0.917,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-02-22"
+    },
+    {
+      "x": 1.626,
+      "y": 0.165,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-04-28"
+    },
+    {
+      "x": 1.231,
+      "y": 1.071,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-04-07"
+    },
+    {
+      "x": -0.663,
+      "y": -0.832,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-03-25"
+    },
+    {
+      "x": -2.72,
+      "y": -3.335,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-08-15"
+    },
+    {
+      "x": 0.177,
+      "y": 0.087,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-10-09"
+    },
+    {
+      "x": -1.55,
+      "y": -1.643,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-07-22"
+    },
+    {
+      "x": -1.562,
+      "y": -2.048,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-08-30"
+    },
+    {
+      "x": -1.514,
+      "y": 1.102,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-01-21"
+    },
+    {
+      "x": 0.078,
+      "y": 0.585,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-10-27"
+    },
+    {
+      "x": 0.316,
+      "y": -0.819,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-08-02"
+    },
+    {
+      "x": 3.059,
+      "y": 0.975,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-04-29"
+    },
+    {
+      "x": -0.65,
+      "y": 1.047,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-02-06"
+    },
+    {
+      "x": -0.13,
+      "y": 1.207,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-12-10"
+    },
+    {
+      "x": 0.883,
+      "y": 0.087,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-21"
+    },
+    {
+      "x": -0.028,
+      "y": 1.35,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-11-08"
+    },
+    {
+      "x": 0.673,
+      "y": -0.479,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-20"
+    },
+    {
+      "x": 1.237,
+      "y": 0.794,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-04-12"
+    },
+    {
+      "x": -0.577,
+      "y": -1.927,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-08-21"
+    },
+    {
+      "x": -1.376,
+      "y": 1.611,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-02-07"
+    },
+    {
+      "x": 0.284,
+      "y": 1.041,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-11-11"
+    },
+    {
+      "x": -1.882,
+      "y": -1.322,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-10-10"
+    },
+    {
+      "x": 2.388,
+      "y": 0.189,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-05-10"
+    },
+    {
+      "x": 1.302,
+      "y": -0.486,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-07-01"
+    },
+    {
+      "x": 0.4,
+      "y": 0.257,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-11-03"
+    },
+    {
+      "x": -2.196,
+      "y": -2.382,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-07-10"
+    },
+    {
+      "x": -0.915,
+      "y": 1.556,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-01-28"
+    },
+    {
+      "x": 0.269,
+      "y": 1.42,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-02-25"
+    },
+    {
+      "x": 0.406,
+      "y": -0.759,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-08-23"
+    },
+    {
+      "x": -0.624,
+      "y": 0.685,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-01-25"
+    },
+    {
+      "x": 0.73,
+      "y": -0.125,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-09-13"
+    },
+    {
+      "x": 0.421,
+      "y": -0.945,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-08-24"
+    },
+    {
+      "x": -1.737,
+      "y": 1.486,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-17"
+    },
+    {
+      "x": -0.386,
+      "y": 0.534,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2023-12-02"
+    },
+    {
+      "x": 1.535,
+      "y": 0.014,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-25"
+    },
+    {
+      "x": 0.703,
+      "y": -0.438,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-08-24"
+    },
+    {
+      "x": 2.36,
+      "y": 0.096,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-06-08"
+    },
+    {
+      "x": 0.537,
+      "y": -0.555,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-09-07"
+    },
+    {
+      "x": 1.261,
+      "y": -0.938,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-05-05"
+    },
+    {
+      "x": -0.57,
+      "y": 1.313,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-02-16"
+    },
+    {
+      "x": 1.466,
+      "y": -0.349,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-05-29"
+    },
+    {
+      "x": 0.427,
+      "y": 1.046,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-03-12"
+    },
+    {
+      "x": 0.882,
+      "y": -0.907,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-07-30"
+    },
+    {
+      "x": 0.436,
+      "y": 0.84,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-10-27"
+    },
+    {
+      "x": 0.732,
+      "y": 0.442,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-10-27"
+    },
+    {
+      "x": 1.89,
+      "y": 0.449,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-04-14"
+    },
+    {
+      "x": 2.153,
+      "y": 0.733,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-04-24"
+    },
+    {
+      "x": 1.848,
+      "y": -0.019,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-06-24"
+    },
+    {
+      "x": 1.927,
+      "y": 0.048,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-04-21"
+    },
+    {
+      "x": 1.112,
+      "y": 0.655,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-03-15"
+    },
+    {
+      "x": 1.756,
+      "y": 0.428,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-05-13"
+    },
+    {
+      "x": 0.9,
+      "y": -0.641,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-28"
+    },
+    {
+      "x": 2.116,
+      "y": 0.105,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-06-05"
+    },
+    {
+      "x": 1.734,
+      "y": -0.134,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-05-23"
+    },
+    {
+      "x": 2.215,
+      "y": 0.019,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-06-24"
+    },
+    {
+      "x": -0.367,
+      "y": -0.097,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-04-11"
+    },
+    {
+      "x": -0.862,
+      "y": -1.953,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-07-20"
+    },
+    {
+      "x": -0.491,
+      "y": -2.429,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-08-04"
+    },
+    {
+      "x": 0.568,
+      "y": 0.772,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-10-20"
+    },
+    {
+      "x": -0.77,
+      "y": -0.208,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-09-28"
+    },
+    {
+      "x": 1.51,
+      "y": -0.76,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-08-10"
+    },
+    {
+      "x": -0.872,
+      "y": 1.36,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-11-14"
+    },
+    {
+      "x": 2.184,
+      "y": 1.194,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-04-02"
+    },
+    {
+      "x": 1.121,
+      "y": 0.897,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-03-10"
+    },
+    {
+      "x": 0.548,
+      "y": 0.541,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-10-21"
+    },
+    {
+      "x": 0.927,
+      "y": 0.891,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-03-16"
+    },
+    {
+      "x": -1.411,
+      "y": -1.92,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-09-07"
+    },
+    {
+      "x": 0.33,
+      "y": 0.287,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-10-12"
+    },
+    {
+      "x": -0.182,
+      "y": -1.488,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-08-26"
+    },
+    {
+      "x": 0.261,
+      "y": -0.166,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-06-21"
+    },
+    {
+      "x": 1.169,
+      "y": 0.247,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-10-01"
+    },
+    {
+      "x": 1.397,
+      "y": -0.455,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-07-31"
+    },
+    {
+      "x": -0.417,
+      "y": 0.627,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-10-20"
+    },
+    {
+      "x": 1.375,
+      "y": -0.526,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-07-22"
+    },
+    {
+      "x": -1.116,
+      "y": 1.507,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-12-10"
+    },
+    {
+      "x": -0.832,
+      "y": -0.105,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-10-12"
+    },
+    {
+      "x": 1.212,
+      "y": -1.152,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-07-29"
+    },
+    {
+      "x": 0.836,
+      "y": -0.073,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-04"
+    },
+    {
+      "x": 2.706,
+      "y": 0.7,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-05-08"
+    },
+    {
+      "x": 0.903,
+      "y": -0.759,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-19"
+    },
+    {
+      "x": 1.475,
+      "y": -0.28,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-17"
+    },
+    {
+      "x": 1.161,
+      "y": 0.234,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-10-04"
+    },
+    {
+      "x": 0.948,
+      "y": -1.165,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-05-10"
+    },
+    {
+      "x": 0.955,
+      "y": -0.408,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-07-17"
+    },
+    {
+      "x": -0.041,
+      "y": 1.001,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-02-19"
+    },
+    {
+      "x": -0.095,
+      "y": 0.057,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-11-18"
+    },
+    {
+      "x": 0.678,
+      "y": -0.48,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-21"
+    },
+    {
+      "x": 2.258,
+      "y": 0.317,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-29"
+    },
+    {
+      "x": -0.021,
+      "y": 0.261,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-10-12"
+    },
+    {
+      "x": -0.83,
+      "y": -2.921,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2024-08-08"
+    },
+    {
+      "x": -1.547,
+      "y": 1.3,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-12-26"
+    },
+    {
+      "x": 0.346,
+      "y": -0.912,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-10-07"
+    },
+    {
+      "x": -1.775,
+      "y": 1.53,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-12-28"
+    },
+    {
+      "x": 0.084,
+      "y": 1.241,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-02-22"
+    },
+    {
+      "x": 0.256,
+      "y": -0.332,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-09-11"
+    },
+    {
+      "x": -2.843,
+      "y": 0.951,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-01-08"
+    },
+    {
+      "x": -0.371,
+      "y": 1.336,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-11-21"
+    },
+    {
+      "x": 0.676,
+      "y": 1.203,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-02-25"
+    },
+    {
+      "x": -0.169,
+      "y": 0.376,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-02-03"
+    },
+    {
+      "x": -1.017,
+      "y": -2.958,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-07-02"
+    },
+    {
+      "x": 0.641,
+      "y": 0.644,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-03-18"
+    },
+    {
+      "x": -0.26,
+      "y": 1.751,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-01-29"
+    },
+    {
+      "x": 1.748,
+      "y": -0.604,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-07-05"
+    },
+    {
+      "x": 0.329,
+      "y": -1.523,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-07-04"
+    },
+    {
+      "x": -0.426,
+      "y": 0.826,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-11-15"
+    },
+    {
+      "x": -0.187,
+      "y": 0.489,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-10-17"
+    },
+    {
+      "x": -3.498,
+      "y": -2.135,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2025-02-27"
+    },
+    {
+      "x": 1.798,
+      "y": -0.198,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-05-28"
+    },
+    {
+      "x": 0.582,
+      "y": -0.749,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-30"
+    },
+    {
+      "x": -0.682,
+      "y": 0.0,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-11-28"
+    },
+    {
+      "x": -2.657,
+      "y": -0.696,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2024-02-03"
+    },
+    {
+      "x": -0.592,
+      "y": 0.909,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-12-29"
+    },
+    {
+      "x": -2.132,
+      "y": 1.237,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-27"
+    },
+    {
+      "x": -0.981,
+      "y": 0.682,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-11-21"
+    },
+    {
+      "x": -0.282,
+      "y": 0.686,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-02-28"
+    },
+    {
+      "x": 1.08,
+      "y": -0.772,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-08-10"
+    },
+    {
+      "x": 0.696,
+      "y": -0.188,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-09-03"
+    },
+    {
+      "x": -0.856,
+      "y": 0.461,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-12-20"
+    },
+    {
+      "x": -1.921,
+      "y": -1.928,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2024-08-04"
+    },
+    {
+      "x": -0.198,
+      "y": 0.46,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-02-02"
+    },
+    {
+      "x": 0.753,
+      "y": -0.053,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-05-09"
+    },
+    {
+      "x": -0.324,
+      "y": -1.442,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2024-09-06"
+    },
+    {
+      "x": -1.229,
+      "y": 1.078,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-01-31"
+    },
+    {
+      "x": 0.387,
+      "y": -1.134,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-07-30"
+    },
+    {
+      "x": -0.359,
+      "y": 0.725,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-12-03"
+    },
+    {
+      "x": 1.261,
+      "y": -0.555,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-07-16"
+    },
+    {
+      "x": -3.466,
+      "y": -0.426,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2023-11-30"
+    },
+    {
+      "x": 1.852,
+      "y": -0.488,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-06-20"
+    },
+    {
+      "x": 1.02,
+      "y": -1.018,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-07-03"
+    },
+    {
+      "x": -0.924,
+      "y": 1.196,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-02-12"
+    },
+    {
+      "x": 0.487,
+      "y": -0.306,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-09-09"
+    },
+    {
+      "x": -0.925,
+      "y": 1.15,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2023-11-24"
+    },
+    {
+      "x": -3.592,
+      "y": 0.278,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-12-31"
+    },
+    {
+      "x": 0.875,
+      "y": -0.452,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-07-13"
+    },
+    {
+      "x": 1.224,
+      "y": -0.446,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-11"
+    },
+    {
+      "x": 1.818,
+      "y": 0.192,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-05-09"
+    },
+    {
+      "x": -0.422,
+      "y": 0.621,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-03-21"
+    },
+    {
+      "x": 1.709,
+      "y": 0.288,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-04-12"
+    },
+    {
+      "x": -0.426,
+      "y": 0.546,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-03-25"
+    },
+    {
+      "x": 1.141,
+      "y": 1.426,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-03-07"
+    },
+    {
+      "x": 0.841,
+      "y": 1.939,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-03-05"
+    },
+    {
+      "x": -0.224,
+      "y": 0.892,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-11-15"
+    },
+    {
+      "x": -0.308,
+      "y": 0.008,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-03-28"
+    },
+    {
+      "x": 0.522,
+      "y": -1.868,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-06-16"
+    },
+    {
+      "x": -1.297,
+      "y": 1.166,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-01-28"
+    },
+    {
+      "x": 1.287,
+      "y": -0.418,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-09-10"
+    },
+    {
+      "x": -0.523,
+      "y": -0.852,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-10-02"
+    },
+    {
+      "x": -0.854,
+      "y": -1.846,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2026-06-24"
+    },
+    {
+      "x": -1.124,
+      "y": 0.283,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-01-08"
+    },
+    {
+      "x": -0.969,
+      "y": -0.579,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-10-05"
+    },
+    {
+      "x": -0.549,
+      "y": -1.346,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-05-04"
+    },
+    {
+      "x": 0.389,
+      "y": -0.379,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-05-10"
+    },
+    {
+      "x": -0.244,
+      "y": -1.179,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-09-14"
+    },
+    {
+      "x": -0.963,
+      "y": 0.386,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-01-05"
+    },
+    {
+      "x": 0.382,
+      "y": 0.804,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-10-22"
+    },
+    {
+      "x": 2.229,
+      "y": 0.434,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-06-13"
+    },
+    {
+      "x": -1.814,
+      "y": 1.108,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-12-19"
+    },
+    {
+      "x": -0.544,
+      "y": 0.51,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2026-10-26"
+    },
+    {
+      "x": 1.763,
+      "y": -0.2,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2026-06-24"
+    },
+    {
+      "x": 2.785,
+      "y": 0.31,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-05-25"
+    },
+    {
+      "x": 0.942,
+      "y": -1.191,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-08-08"
+    },
+    {
+      "x": -0.893,
+      "y": 1.219,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-11-26"
+    },
+    {
+      "x": 0.206,
+      "y": -0.941,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-09-01"
+    },
+    {
+      "x": 2.122,
+      "y": -0.329,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-05-20"
+    },
+    {
+      "x": 0.826,
+      "y": 0.831,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-03-24"
+    },
+    {
+      "x": -1.156,
+      "y": -1.511,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-08-08"
+    },
+    {
+      "x": -0.022,
+      "y": -1.407,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-08-03"
+    },
+    {
+      "x": 2.543,
+      "y": -0.375,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-06-09"
+    },
+    {
+      "x": 1.227,
+      "y": 0.49,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-04-05"
+    },
+    {
+      "x": -1.478,
+      "y": -1.542,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2024-08-02"
+    },
+    {
+      "x": -1.771,
+      "y": 1.469,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-02-02"
+    },
+    {
+      "x": -0.575,
+      "y": 0.94,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-01-09"
+    },
+    {
+      "x": 1.228,
+      "y": -0.526,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-06-17"
+    },
+    {
+      "x": 0.544,
+      "y": 0.278,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-08"
+    },
+    {
+      "x": -1.632,
+      "y": 2.036,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2023-12-21"
+    },
+    {
+      "x": -0.406,
+      "y": 0.074,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-03-09"
+    },
+    {
+      "x": -1.325,
+      "y": -0.091,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-02-02"
+    },
+    {
+      "x": -0.709,
+      "y": 1.064,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-02-16"
+    },
+    {
+      "x": -1.498,
+      "y": 0.791,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-11-17"
+    },
+    {
+      "x": -0.784,
+      "y": 1.069,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-02-17"
+    },
+    {
+      "x": -1.76,
+      "y": 0.681,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-02-01"
+    },
+    {
+      "x": -1.74,
+      "y": 1.269,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-12-17"
+    },
+    {
+      "x": 1.19,
+      "y": -1.141,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-06-05"
+    },
+    {
+      "x": 0.903,
+      "y": -0.812,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-23"
+    },
+    {
+      "x": 2.301,
+      "y": 0.648,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-04-25"
+    },
+    {
+      "x": -0.598,
+      "y": 0.2,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-12-05"
+    },
+    {
+      "x": -1.179,
+      "y": 1.516,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-27"
+    },
+    {
+      "x": -1.097,
+      "y": 0.731,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-11-23"
+    },
+    {
+      "x": -0.869,
+      "y": -1.117,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-07-03"
+    },
+    {
+      "x": 0.847,
+      "y": -0.146,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-09-29"
+    },
+    {
+      "x": 1.348,
+      "y": -1.202,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-07-10"
+    },
+    {
+      "x": -0.425,
+      "y": 0.808,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-05-03"
+    },
+    {
+      "x": -1.642,
+      "y": 1.408,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-12-13"
+    },
+    {
+      "x": -2.219,
+      "y": -3.888,
+      "cluster": 2,
+      "city": "Karachi",
+      "day": "2025-08-21"
+    },
+    {
+      "x": 1.589,
+      "y": 0.015,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-04-24"
+    },
+    {
+      "x": 0.344,
+      "y": -0.913,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-08-25"
+    },
+    {
+      "x": -1.519,
+      "y": -1.28,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2025-03-14"
+    },
+    {
+      "x": 1.21,
+      "y": 0.82,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-04-13"
+    },
+    {
+      "x": -0.222,
+      "y": 0.907,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-11-13"
+    },
+    {
+      "x": -1.638,
+      "y": -2.895,
+      "cluster": 2,
+      "city": "Rahim Yar Khan",
+      "day": "2024-08-16"
+    },
+    {
+      "x": 0.91,
+      "y": -0.652,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-07-28"
+    },
+    {
+      "x": -1.354,
+      "y": -0.547,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-03-16"
+    },
+    {
+      "x": -1.085,
+      "y": -2.493,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-08-16"
+    },
+    {
+      "x": 0.22,
+      "y": 1.602,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-02-18"
+    },
+    {
+      "x": 2.229,
+      "y": -0.503,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-06-10"
+    },
+    {
+      "x": -0.893,
+      "y": 0.973,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-02-18"
+    },
+    {
+      "x": -0.335,
+      "y": 0.812,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-02-23"
+    },
+    {
+      "x": -1.137,
+      "y": 1.27,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-11-19"
+    },
+    {
+      "x": -0.847,
+      "y": 1.889,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-01-09"
+    },
+    {
+      "x": -1.858,
+      "y": 1.219,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-12-09"
+    },
+    {
+      "x": 1.233,
+      "y": 0.707,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2025-03-26"
+    },
+    {
+      "x": -0.253,
+      "y": -0.626,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-04-08"
+    },
+    {
+      "x": -0.52,
+      "y": 1.046,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-02-11"
+    },
+    {
+      "x": 0.176,
+      "y": 0.305,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-11-10"
+    },
+    {
+      "x": -1.232,
+      "y": 0.976,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2023-11-28"
+    },
+    {
+      "x": 0.406,
+      "y": -1.397,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-08-23"
+    },
+    {
+      "x": -0.532,
+      "y": -1.289,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-04-18"
+    },
+    {
+      "x": -0.844,
+      "y": 1.183,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-02-03"
+    },
+    {
+      "x": -0.942,
+      "y": -0.834,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-04-28"
+    },
+    {
+      "x": -0.819,
+      "y": 0.7,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-01-08"
+    },
+    {
+      "x": 0.267,
+      "y": -0.909,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-09-03"
+    },
+    {
+      "x": -1.395,
+      "y": -0.443,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-10-15"
+    },
+    {
+      "x": 0.825,
+      "y": -0.954,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-08-24"
+    },
+    {
+      "x": 0.598,
+      "y": 1.19,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-02-24"
+    },
+    {
+      "x": -1.404,
+      "y": 1.466,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2024-12-19"
+    },
+    {
+      "x": -0.525,
+      "y": -0.945,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-09-13"
+    },
+    {
+      "x": 0.012,
+      "y": 0.456,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-03-16"
+    },
+    {
+      "x": -0.361,
+      "y": 0.971,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2026-02-14"
+    },
+    {
+      "x": 1.49,
+      "y": 0.094,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-06-14"
+    },
+    {
+      "x": -0.24,
+      "y": 1.893,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-01-28"
+    },
+    {
+      "x": 0.173,
+      "y": 0.796,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-30"
+    },
+    {
+      "x": -1.443,
+      "y": 1.669,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-01-10"
+    },
+    {
+      "x": 1.538,
+      "y": 1.243,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-03-21"
+    },
+    {
+      "x": -0.975,
+      "y": 1.112,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-11-08"
+    },
+    {
+      "x": -3.126,
+      "y": -0.638,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-01-06"
+    },
+    {
+      "x": 0.557,
+      "y": 0.463,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-11-05"
+    },
+    {
+      "x": -0.262,
+      "y": 0.628,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-11-04"
+    },
+    {
+      "x": 0.228,
+      "y": -0.184,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-11-01"
+    },
+    {
+      "x": -0.475,
+      "y": 0.832,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-12-09"
+    },
+    {
+      "x": -1.207,
+      "y": 1.327,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-12-02"
+    },
+    {
+      "x": -0.547,
+      "y": -0.004,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2024-11-29"
+    },
+    {
+      "x": 0.055,
+      "y": 1.94,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2025-11-17"
+    },
+    {
+      "x": 0.214,
+      "y": -0.23,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-02-21"
+    },
+    {
+      "x": -0.964,
+      "y": 1.556,
+      "cluster": 0,
+      "city": "Multan",
+      "day": "2025-12-05"
+    },
+    {
+      "x": 0.754,
+      "y": -0.053,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-09-18"
+    },
+    {
+      "x": -2.136,
+      "y": 1.169,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-12-29"
+    },
+    {
+      "x": -3.65,
+      "y": -1.354,
+      "cluster": 2,
+      "city": "Lahore",
+      "day": "2026-03-18"
+    },
+    {
+      "x": 1.452,
+      "y": 0.209,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-04-25"
+    },
+    {
+      "x": -0.45,
+      "y": -0.808,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2026-03-20"
+    },
+    {
+      "x": -2.266,
+      "y": 1.052,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-12-28"
+    },
+    {
+      "x": 0.232,
+      "y": -0.688,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-10-15"
+    },
+    {
+      "x": -1.666,
+      "y": 0.947,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2023-11-28"
+    },
+    {
+      "x": -1.496,
+      "y": 0.745,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-11-20"
+    },
+    {
+      "x": 0.158,
+      "y": -0.143,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-11"
+    },
+    {
+      "x": 0.457,
+      "y": -0.687,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-07-31"
+    },
+    {
+      "x": -0.01,
+      "y": 0.423,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2026-02-04"
+    },
+    {
+      "x": -1.169,
+      "y": -1.517,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-10-07"
+    },
+    {
+      "x": -0.351,
+      "y": 0.168,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-03-28"
+    },
+    {
+      "x": 2.153,
+      "y": 0.507,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-04-12"
+    },
+    {
+      "x": 0.881,
+      "y": 0.106,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-10-19"
+    },
+    {
+      "x": 2.762,
+      "y": -0.336,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-06-11"
+    },
+    {
+      "x": -2.225,
+      "y": 1.297,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-02-29"
+    },
+    {
+      "x": 1.295,
+      "y": -0.613,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-17"
+    },
+    {
+      "x": 1.301,
+      "y": -0.071,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-09-26"
+    },
+    {
+      "x": 0.615,
+      "y": -0.271,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-10-01"
+    },
+    {
+      "x": -1.309,
+      "y": 1.848,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2026-01-12"
+    },
+    {
+      "x": -0.275,
+      "y": -1.422,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-04-06"
+    },
+    {
+      "x": 0.266,
+      "y": -1.226,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2026-06-19"
+    },
+    {
+      "x": 1.67,
+      "y": -0.123,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-05-04"
+    },
+    {
+      "x": 1.13,
+      "y": 0.493,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-03-16"
+    },
+    {
+      "x": 1.324,
+      "y": 1.451,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-04-10"
+    },
+    {
+      "x": 1.297,
+      "y": 0.524,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-04-10"
+    },
+    {
+      "x": 1.57,
+      "y": 1.371,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-04-07"
+    },
+    {
+      "x": 0.32,
+      "y": -1.188,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-08-21"
+    },
+    {
+      "x": -1.909,
+      "y": -3.061,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2026-07-20"
+    },
+    {
+      "x": 1.411,
+      "y": -0.424,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2024-06-28"
+    },
+    {
+      "x": 1.27,
+      "y": 1.215,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-04-03"
+    },
+    {
+      "x": -0.308,
+      "y": -1.515,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2024-08-09"
+    },
+    {
+      "x": 1.879,
+      "y": -0.433,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-05-22"
+    },
+    {
+      "x": 0.062,
+      "y": 0.289,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-02-13"
+    },
+    {
+      "x": -0.139,
+      "y": -1.785,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-07-01"
+    },
+    {
+      "x": -1.37,
+      "y": 0.932,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-11-25"
+    },
+    {
+      "x": -1.976,
+      "y": 1.217,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2023-12-23"
+    },
+    {
+      "x": -1.62,
+      "y": 1.358,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-12-11"
+    },
+    {
+      "x": 2.363,
+      "y": 0.023,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-05-17"
+    },
+    {
+      "x": 0.627,
+      "y": -0.807,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-08-08"
+    },
+    {
+      "x": -0.979,
+      "y": -1.99,
+      "cluster": 2,
+      "city": "Islamabad",
+      "day": "2025-09-07"
+    },
+    {
+      "x": -0.459,
+      "y": 0.221,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2025-11-26"
+    },
+    {
+      "x": 2.145,
+      "y": 0.456,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2025-04-11"
+    },
+    {
+      "x": -0.764,
+      "y": 0.978,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-02-15"
+    },
+    {
+      "x": -0.064,
+      "y": -0.876,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-09-13"
+    },
+    {
+      "x": -1.253,
+      "y": 1.164,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2025-02-21"
+    },
+    {
+      "x": -1.184,
+      "y": 1.786,
+      "cluster": 0,
+      "city": "Rahim Yar Khan",
+      "day": "2024-12-21"
+    },
+    {
+      "x": 0.305,
+      "y": -1.099,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2024-08-26"
+    },
+    {
+      "x": 0.65,
+      "y": -0.112,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-09-17"
+    },
+    {
+      "x": -1.8,
+      "y": 1.041,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2023-12-07"
+    },
+    {
+      "x": 0.213,
+      "y": -0.96,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-09-22"
+    },
+    {
+      "x": 1.338,
+      "y": -0.359,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2025-04-05"
+    },
+    {
+      "x": -0.749,
+      "y": -0.797,
+      "cluster": 2,
+      "city": "Multan",
+      "day": "2024-04-13"
+    },
+    {
+      "x": 1.587,
+      "y": 0.633,
+      "cluster": 1,
+      "city": "Islamabad",
+      "day": "2025-04-22"
+    },
+    {
+      "x": 0.263,
+      "y": -0.629,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-09-11"
+    },
+    {
+      "x": 0.333,
+      "y": -0.986,
+      "cluster": 1,
+      "city": "Karachi",
+      "day": "2024-07-17"
+    },
+    {
+      "x": -0.829,
+      "y": 0.737,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-03-01"
+    },
+    {
+      "x": 0.857,
+      "y": -0.057,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2024-04-20"
+    },
+    {
+      "x": 0.004,
+      "y": 0.653,
+      "cluster": 0,
+      "city": "Karachi",
+      "day": "2023-11-24"
+    },
+    {
+      "x": -2.383,
+      "y": 1.245,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-12-29"
+    },
+    {
+      "x": 1.358,
+      "y": 0.022,
+      "cluster": 1,
+      "city": "Multan",
+      "day": "2026-05-05"
+    },
+    {
+      "x": 1.635,
+      "y": 0.392,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-04-18"
+    },
+    {
+      "x": 0.42,
+      "y": -0.396,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2025-09-13"
+    },
+    {
+      "x": 1.423,
+      "y": 0.453,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-05-07"
+    },
+    {
+      "x": -3.098,
+      "y": 0.705,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2024-12-27"
+    },
+    {
+      "x": -0.354,
+      "y": 0.933,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2026-02-22"
+    },
+    {
+      "x": 0.55,
+      "y": 1.118,
+      "cluster": 1,
+      "city": "Rahim Yar Khan",
+      "day": "2026-11-08"
+    },
+    {
+      "x": -1.81,
+      "y": 1.67,
+      "cluster": 0,
+      "city": "Islamabad",
+      "day": "2024-01-01"
+    },
+    {
+      "x": -0.046,
+      "y": 0.852,
+      "cluster": 0,
+      "city": "Lahore",
+      "day": "2025-03-11"
+    },
+    {
+      "x": 0.884,
+      "y": 1.658,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2024-03-16"
+    },
+    {
+      "x": 0.157,
+      "y": 0.345,
+      "cluster": 1,
+      "city": "Lahore",
+      "day": "2026-03-23"
+    }
+  ],
+  "monthly": {
+    "Islamabad": [
+      {
+        "month": 1,
+        "shares": {
+          "0": 93.5,
+          "1": 0.0,
+          "2": 6.5
+        }
+      },
+      {
+        "month": 2,
+        "shares": {
+          "0": 85.9,
+          "1": 0.0,
+          "2": 14.1
+        }
+      },
+      {
+        "month": 3,
+        "shares": {
+          "0": 57.0,
+          "1": 18.3,
+          "2": 24.7
+        }
+      },
+      {
+        "month": 4,
+        "shares": {
+          "0": 7.8,
+          "1": 68.9,
+          "2": 23.3
+        }
+      },
+      {
+        "month": 5,
+        "shares": {
+          "0": 1.1,
+          "1": 88.2,
+          "2": 10.8
+        }
+      },
+      {
+        "month": 6,
+        "shares": {
+          "0": 0.0,
+          "1": 84.4,
+          "2": 15.6
+        }
+      },
+      {
+        "month": 7,
+        "shares": {
+          "0": 0.0,
+          "1": 47.3,
+          "2": 52.7
+        }
+      },
+      {
+        "month": 8,
+        "shares": {
+          "0": 0.0,
+          "1": 36.6,
+          "2": 63.4
+        }
+      },
+      {
+        "month": 9,
+        "shares": {
+          "0": 3.3,
+          "1": 61.1,
+          "2": 35.6
+        }
+      },
+      {
+        "month": 10,
+        "shares": {
+          "0": 74.2,
+          "1": 8.6,
+          "2": 17.2
+        }
+      },
+      {
+        "month": 11,
+        "shares": {
+          "0": 93.6,
+          "1": 0.0,
+          "2": 6.4
+        }
+      },
+      {
+        "month": 12,
+        "shares": {
+          "0": 96.8,
+          "1": 0.0,
+          "2": 3.2
+        }
+      }
+    ],
+    "Karachi": [
+      {
+        "month": 1,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      },
+      {
+        "month": 2,
+        "shares": {
+          "0": 42.4,
+          "1": 54.1,
+          "2": 3.5
+        }
+      },
+      {
+        "month": 3,
+        "shares": {
+          "0": 3.2,
+          "1": 92.5,
+          "2": 4.3
+        }
+      },
+      {
+        "month": 4,
+        "shares": {
+          "0": 1.1,
+          "1": 96.7,
+          "2": 2.2
+        }
+      },
+      {
+        "month": 5,
+        "shares": {
+          "0": 1.1,
+          "1": 97.8,
+          "2": 1.1
+        }
+      },
+      {
+        "month": 6,
+        "shares": {
+          "0": 0.0,
+          "1": 82.2,
+          "2": 17.8
+        }
+      },
+      {
+        "month": 7,
+        "shares": {
+          "0": 4.3,
+          "1": 59.1,
+          "2": 36.6
+        }
+      },
+      {
+        "month": 8,
+        "shares": {
+          "0": 3.2,
+          "1": 30.1,
+          "2": 66.7
+        }
+      },
+      {
+        "month": 9,
+        "shares": {
+          "0": 1.1,
+          "1": 66.7,
+          "2": 32.2
+        }
+      },
+      {
+        "month": 10,
+        "shares": {
+          "0": 3.2,
+          "1": 92.5,
+          "2": 4.3
+        }
+      },
+      {
+        "month": 11,
+        "shares": {
+          "0": 56.4,
+          "1": 41.5,
+          "2": 2.1
+        }
+      },
+      {
+        "month": 12,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      }
+    ],
+    "Lahore": [
+      {
+        "month": 1,
+        "shares": {
+          "0": 95.7,
+          "1": 0.0,
+          "2": 4.3
+        }
+      },
+      {
+        "month": 2,
+        "shares": {
+          "0": 91.8,
+          "1": 0.0,
+          "2": 8.2
+        }
+      },
+      {
+        "month": 3,
+        "shares": {
+          "0": 39.8,
+          "1": 47.3,
+          "2": 12.9
+        }
+      },
+      {
+        "month": 4,
+        "shares": {
+          "0": 2.2,
+          "1": 87.8,
+          "2": 10.0
+        }
+      },
+      {
+        "month": 5,
+        "shares": {
+          "0": 1.1,
+          "1": 93.5,
+          "2": 5.4
+        }
+      },
+      {
+        "month": 6,
+        "shares": {
+          "0": 1.1,
+          "1": 84.4,
+          "2": 14.4
+        }
+      },
+      {
+        "month": 7,
+        "shares": {
+          "0": 1.1,
+          "1": 54.8,
+          "2": 44.1
+        }
+      },
+      {
+        "month": 8,
+        "shares": {
+          "0": 0.0,
+          "1": 45.2,
+          "2": 54.8
+        }
+      },
+      {
+        "month": 9,
+        "shares": {
+          "0": 2.2,
+          "1": 74.4,
+          "2": 23.3
+        }
+      },
+      {
+        "month": 10,
+        "shares": {
+          "0": 63.4,
+          "1": 26.9,
+          "2": 9.7
+        }
+      },
+      {
+        "month": 11,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      },
+      {
+        "month": 12,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      }
+    ],
+    "Multan": [
+      {
+        "month": 1,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      },
+      {
+        "month": 2,
+        "shares": {
+          "0": 89.4,
+          "1": 5.9,
+          "2": 4.7
+        }
+      },
+      {
+        "month": 3,
+        "shares": {
+          "0": 25.8,
+          "1": 66.7,
+          "2": 7.5
+        }
+      },
+      {
+        "month": 4,
+        "shares": {
+          "0": 2.2,
+          "1": 88.9,
+          "2": 8.9
+        }
+      },
+      {
+        "month": 5,
+        "shares": {
+          "0": 1.1,
+          "1": 98.9,
+          "2": 0.0
+        }
+      },
+      {
+        "month": 6,
+        "shares": {
+          "0": 0.0,
+          "1": 95.6,
+          "2": 4.4
+        }
+      },
+      {
+        "month": 7,
+        "shares": {
+          "0": 1.1,
+          "1": 79.6,
+          "2": 19.4
+        }
+      },
+      {
+        "month": 8,
+        "shares": {
+          "0": 1.1,
+          "1": 72.0,
+          "2": 26.9
+        }
+      },
+      {
+        "month": 9,
+        "shares": {
+          "0": 0.0,
+          "1": 94.4,
+          "2": 5.6
+        }
+      },
+      {
+        "month": 10,
+        "shares": {
+          "0": 22.6,
+          "1": 74.2,
+          "2": 3.2
+        }
+      },
+      {
+        "month": 11,
+        "shares": {
+          "0": 100.0,
+          "1": 0.0,
+          "2": 0.0
+        }
+      },
+      {
+        "month": 12,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      }
+    ],
+    "Rahim Yar Khan": [
+      {
+        "month": 1,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      },
+      {
+        "month": 2,
+        "shares": {
+          "0": 88.2,
+          "1": 5.9,
+          "2": 5.9
+        }
+      },
+      {
+        "month": 3,
+        "shares": {
+          "0": 20.4,
+          "1": 75.3,
+          "2": 4.3
+        }
+      },
+      {
+        "month": 4,
+        "shares": {
+          "0": 3.3,
+          "1": 94.4,
+          "2": 2.2
+        }
+      },
+      {
+        "month": 5,
+        "shares": {
+          "0": 0.0,
+          "1": 100.0,
+          "2": 0.0
+        }
+      },
+      {
+        "month": 6,
+        "shares": {
+          "0": 1.1,
+          "1": 95.6,
+          "2": 3.3
+        }
+      },
+      {
+        "month": 7,
+        "shares": {
+          "0": 0.0,
+          "1": 94.6,
+          "2": 5.4
+        }
+      },
+      {
+        "month": 8,
+        "shares": {
+          "0": 0.0,
+          "1": 79.6,
+          "2": 20.4
+        }
+      },
+      {
+        "month": 9,
+        "shares": {
+          "0": 0.0,
+          "1": 93.3,
+          "2": 6.7
+        }
+      },
+      {
+        "month": 10,
+        "shares": {
+          "0": 5.4,
+          "1": 92.5,
+          "2": 2.2
+        }
+      },
+      {
+        "month": 11,
+        "shares": {
+          "0": 85.1,
+          "1": 14.9,
+          "2": 0.0
+        }
+      },
+      {
+        "month": 12,
+        "shares": {
+          "0": 98.9,
+          "1": 0.0,
+          "2": 1.1
+        }
+      }
+    ]
+  }
+}
