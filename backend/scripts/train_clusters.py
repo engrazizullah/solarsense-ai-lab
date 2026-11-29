@@ -6,7 +6,6 @@ Run from backend/:  uv run python -m scripts.train_clusters
 import json
 from datetime import UTC, datetime
 
-import joblib
 import numpy as np
 import pandas as pd
 from sklearn.cluster import KMeans
@@ -22,6 +21,7 @@ from app.ml.clusters import (
     FEATURES,
     MODEL_PATH,
     REPORT_PATH,
+    bundle_from_fitted,
     make_features,
     name_cluster,
     unique_names,
@@ -148,14 +148,14 @@ def build_report(data: pd.DataFrame) -> tuple[dict, dict]:
         "points": points,
         "monthly": monthly,
     }
-    bundle = {"scaler": scaler, "kmeans": kmeans, "names": names, "features": FEATURES}
+    bundle = bundle_from_fitted(scaler, kmeans, names)
     return report, bundle
 
 
 def main() -> None:
     report, bundle = build_report(load_data())
     ARTIFACT_DIR.mkdir(exist_ok=True)
-    joblib.dump(bundle, MODEL_PATH)
+    MODEL_PATH.write_text(json.dumps(bundle, indent=2), encoding="utf-8")
     REPORT_PATH.write_text(json.dumps(report, indent=2), encoding="utf-8")
 
     print(f"{report['n_days']} days, features: {', '.join(FEATURES)}")

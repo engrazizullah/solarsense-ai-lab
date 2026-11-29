@@ -133,3 +133,27 @@ def test_classify_endpoint_and_validation(monkeypatch):
 
 def test_features_list_is_stable():
     assert FEATURES == ["irradiance_kwh_m2", "temp_max_c", "temp_range_c", "rain_log"]
+
+
+def test_numpy_classify_matches_scikit_learn_kmeans():
+    from sklearn.cluster import KMeans
+    from sklearn.preprocessing import StandardScaler
+
+    from app.ml.clusters import bundle_from_fitted
+
+    data = make_features(synthetic_days())
+    scaler = StandardScaler().fit(data[FEATURES])
+    kmeans = KMeans(n_clusters=3, n_init=10, random_state=0).fit(
+        scaler.transform(data[FEATURES])
+    )
+    bundle = bundle_from_fitted(scaler, kmeans, [("a", "1"), ("b", "2"), ("c", "3")])
+    for _, row in data.sample(60, random_state=0).iterrows():
+        expected = int(kmeans.predict(scaler.transform(row[FEATURES].to_frame().T))[0])
+        got = classify(
+            bundle,
+            row["irradiance_kwh_m2"],
+            row["temp_max_c"],
+            row["temp_min_c"],
+            row["precipitation_mm"],
+        )
+        assert got["cluster"] == expected

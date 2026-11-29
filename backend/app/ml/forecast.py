@@ -2,6 +2,9 @@
 
 The SAME build_features() is used for training and for live predictions,
 so the model always sees inputs prepared exactly the same way.
+
+The API serves the model with NumPy only (coefficients saved as JSON), so the
+server never imports scikit-learn: that saves ~80 MB of RAM on a 512 MB host.
 """
 
 import json
@@ -10,14 +13,13 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
-import joblib
 import numpy as np
 import pandas as pd
 
 from app.services.open_meteo import CITIES
 
 ARTIFACT_DIR = Path(__file__).parent / "artifacts"
-MODEL_PATH = ARTIFACT_DIR / "forecast.joblib"
+MODEL_PATH = ARTIFACT_DIR / "forecast_model.json"
 METRICS_PATH = ARTIFACT_DIR / "forecast_metrics.json"
 
 TARGET = "irradiance_kwh_m2"
@@ -76,9 +78,37 @@ def forecast_next(history: pd.DataFrame, city: str, model: Any) -> tuple[date, f
     return target_day.date(), round(prediction, 2)
 
 
+class LinearModel:
+    """A fitted linear regression: prediction = features · coef + intercept."""
+
+    def __init__(self, features: list[str], coef: list[float], intercept: float):
+        self.features = features
+        self.coef = np.asarray(coef, dtype=float)
+        self.intercept = float(intercept)
+
+    def predict(self, rows: pd.DataFrame) -> np.ndarray:
+        return rows[self.features].to_numpy(dtype=float) @ self.coef + self.intercept
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "type": "linear_regression",
+            "features": self.features,
+            "coef": self.coef.tolist(),
+            "intercept": self.intercept,
+        }
+
+    @classmethod
+    def from_fitted(cls, model: Any, features: list[str]) -> "LinearModel":
+        """Copy coef_/intercept_ from a trained scikit-learn model."""
+        return cls(features, model.coef_.tolist(), float(model.intercept_))
+
+
 @lru_cache
-def load_model() -> Any:
-    return joblib.load(MODEL_PATH)["model"]
+def load_model() -> LinearModel:
+    data = json.loads(MODEL_PATH.read_text(encoding="utf-8"))
+    if data["features"] != FEATURES:
+        raise ValueError("Saved model was trained on different features.")
+    return LinearModel(data["features"], data["coef"], data["intercept"])
 
 
 @lru_cache

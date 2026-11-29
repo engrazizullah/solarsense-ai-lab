@@ -14,7 +14,8 @@ class FastEmbedder:
     def __init__(self, model_name: str = MODEL_NAME) -> None:
         from fastembed import TextEmbedding  # heavy import: only when really used
 
-        self._model = TextEmbedding(model_name)
+        # One thread: smaller ONNX Runtime memory pools on a 512 MB host.
+        self._model = TextEmbedding(model_name, threads=1)
 
     def embed(self, texts: list[str]) -> list[list[float]]:
         return [vector.tolist() for vector in self._model.embed(texts)]
