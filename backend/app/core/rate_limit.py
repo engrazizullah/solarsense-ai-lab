@@ -86,3 +86,22 @@ advisor_global_limiter = RateLimiter(limit=20, window_s=60)
 def limit_advisor(request: Request) -> None:
     """FastAPI dependency: 6 Solar Advisor turns per minute per visitor, 20 in total."""
     _enforce(advisor_limiter, advisor_global_limiter, request)
+
+
+# CPU-heavy endpoints (no LLM, but slow on a small free server)
+dsa_limiter = RateLimiter(limit=20, window_s=60)
+dsa_global_limiter = RateLimiter(limit=60, window_s=60)
+
+
+def limit_dsa(request: Request) -> None:
+    """FastAPI dependency: 20 DSA runs per minute per visitor, 60 in total."""
+    _enforce(dsa_limiter, dsa_global_limiter, request)
+
+
+upload_limiter = RateLimiter(limit=10, window_s=60)
+upload_global_limiter = RateLimiter(limit=30, window_s=60)
+
+
+def limit_upload(request: Request) -> None:
+    """FastAPI dependency: 10 CSV checks per minute per visitor, 30 in total."""
+    _enforce(upload_limiter, upload_global_limiter, request)
