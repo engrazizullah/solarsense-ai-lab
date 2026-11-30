@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 
 import { Card, ErrorBox, PageHeader, Segmented, Stat } from "@/components/ui";
 import { type CitySummary, type WeatherDay, getDaily, getSummary } from "@/lib/weather";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const RANGES = [30, 90, 365] as const;
 type Range = (typeof RANGES)[number];
@@ -152,6 +153,7 @@ export default function DataPipelinePage() {
           ))}
         </div>
       </section>
+      <HowItsBuilt id="weather" />
     </main>
   );
 }

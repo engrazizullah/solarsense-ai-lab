@@ -4,6 +4,7 @@ import { useState } from "react";
 
 import { Card, ErrorBox, PageHeader, Stat } from "@/components/ui";
 import { type ColumnSummary, type ProfileResponse, profileCsv } from "@/lib/pythonCore";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const KIND_STYLE: Record<ColumnSummary["kind"], string> = {
   numeric: "bg-sky-50 text-sky-700",
@@ -158,6 +159,7 @@ export default function PythonCorePage() {
         Under the hood: plain Python with generators, a dataclass and a timing decorator, streamed row by row so
         large files use little memory, and checked against Pandas.
       </p>
+      <HowItsBuilt id="dataCheck" />
     </main>
   );
 }

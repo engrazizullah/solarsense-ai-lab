@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import RichText from "@/components/RichText";
 import { PageHeader } from "@/components/ui";
 import { type AdvisorResponse, type AgentStep, type ChatMessage, askAdvisor } from "@/lib/advisor";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const TOOL_META: Record<string, { icon: string; label: string }> = {
   size_battery_bank: { icon: "🔋", label: "Sized a battery bank" },
@@ -200,6 +201,7 @@ export default function AdvisorPage() {
       <p className="mt-4 text-center text-xs text-zinc-500">
         Estimates only. For hands-on electrical work, always use a qualified electrician.
       </p>
+      <HowItsBuilt id="advisor" />
     </main>
   );
 }

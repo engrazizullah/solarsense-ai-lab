@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 
 import { Card, ErrorBox, PageHeader, Segmented } from "@/components/ui";
 import { type DsaReport, runDsa } from "@/lib/dsa";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const CITIES = ["Islamabad", "Karachi", "Lahore", "Multan", "Rahim Yar Khan"] as const;
 type City = (typeof CITIES)[number];
@@ -249,6 +250,7 @@ export default function DsaPage() {
           </Card>
         </>
       )}
+      <HowItsBuilt id="dsa" />
     </main>
   );
 }

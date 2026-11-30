@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import ForecastStrip from "@/components/ForecastStrip";
 import { getAllPosts } from "@/lib/blog";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const TOOLS = [
   {
@@ -225,6 +226,9 @@ export default function Home() {
           </Link>
         </div>
       </section>
+      <div className="mx-auto max-w-6xl px-6 pb-16">
+        <HowItsBuilt id="home" />
+      </div>
     </main>
   );
 }

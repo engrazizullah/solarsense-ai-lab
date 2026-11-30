@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { Card, ErrorBox, PageHeader, Segmented } from "@/components/ui";
 import type { Chemistry } from "@/lib/battery";
 import { type Appliance, type City, planSolar, type Season, type SeasonLoad, type SolarPlanResult } from "@/lib/solar";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 type Row = Appliance & { id: number };
 
@@ -479,6 +480,7 @@ export default function SolarPlannerPage() {
           </div>
         </div>
       </div>
+      <HowItsBuilt id="solar" />
     </main>
   );
 }

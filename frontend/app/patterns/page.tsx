@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 
 import { Card, ErrorBox, PageHeader, Segmented } from "@/components/ui";
 import { type ClusterReport, type DayType, classifyDay, getClusterReport } from "@/lib/clusters";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const COLORS = ["#f59e0b", "#3b82f6", "#10b981", "#8b5cf6", "#ef4444", "#64748b"];
 const MONTHS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
@@ -259,6 +260,7 @@ export default function PatternsPage() {
           </div>
         </div>
       )}
+      <HowItsBuilt id="patterns" />
     </main>
   );
 }
