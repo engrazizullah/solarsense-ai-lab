@@ -5,6 +5,7 @@ from fastapi.concurrency import run_in_threadpool
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.core.rate_limit import limit_dsa
 from app.db.session import get_session
 from app.models.weather import WeatherDaily
 from app.services import dsa
@@ -22,7 +23,7 @@ def load_days(session: Session, city: str) -> list[dsa.Day]:
     return [dsa.Day(day, round(kwh, 2)) for day, kwh in session.execute(stmt)]
 
 
-@router.get("/run")
+@router.get("/run", dependencies=[Depends(limit_dsa)])
 async def run(
     city: str,
     k: int = Query(5, ge=1, le=20),

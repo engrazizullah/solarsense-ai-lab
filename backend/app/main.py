@@ -15,6 +15,7 @@ from app.api.routes import (
     python_core,
     weather,
 )
+from app.core.body_limit import BodySizeLimit
 from app.core.config import get_settings
 from app.core.logging import setup_logging
 
@@ -34,6 +35,10 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
 
 
 app = FastAPI(title="SolarSense AI Lab API", version="0.1.0", lifespan=lifespan)
+# 5 MB file + room for the multipart wrapper; checked before the body is read
+app.add_middleware(
+    BodySizeLimit, max_bytes=6 * 1024 * 1024, paths={"/api/python-core/profile"}
+)
 app.include_router(battery.router)
 app.include_router(python_core.router)
 app.include_router(weather.router)

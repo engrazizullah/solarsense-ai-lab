@@ -4,9 +4,10 @@ import csv
 import tempfile
 from pathlib import Path
 
-from fastapi import APIRouter, HTTPException, UploadFile
+from fastapi import APIRouter, Depends, HTTPException, UploadFile
 from fastapi.concurrency import run_in_threadpool
 
+from app.core.rate_limit import limit_upload
 from app.schemas.profile import ProfileResponse
 from app.services.profiler import CsvProfiler
 
@@ -16,7 +17,9 @@ MAX_BYTES = 5 * 1024 * 1024  # 5 MB
 CHUNK_BYTES = 64 * 1024
 
 
-@router.post("/profile", response_model=ProfileResponse)
+@router.post(
+    "/profile", response_model=ProfileResponse, dependencies=[Depends(limit_upload)]
+)
 async def profile_csv(file: UploadFile) -> ProfileResponse:
     """Upload a CSV (max 5 MB) and get a data-quality report."""
     if not (file.filename or "").lower().endswith(".csv"):

@@ -37,3 +37,13 @@ def test_non_utf8_file_is_rejected_with_generic_message() -> None:
     response = client.post(URL, files={"file": ("bad.csv", bad, "text/csv")})
     assert response.status_code == 400
     assert "Traceback" not in response.text
+
+
+def test_oversized_upload_is_refused_before_reading() -> None:
+    # Content-Length says 7 MB: the middleware answers 413 without reading it.
+    response = client.post(
+        "/api/python-core/profile",
+        content=b"x",
+        headers={"Content-Length": str(7 * 1024 * 1024), "Content-Type": "text/csv"},
+    )
+    assert response.status_code == 413
