@@ -1,0 +1,34 @@
+name: Daily pipeline
+
+# Refreshes the weather data in Neon every morning.
+# (Render's free server sleeps, so the in-app scheduler is off in production.)
+on:
+  schedule:
+    - cron: "17 2 * * *"  # 02:17 UTC = 07:17 Pakistan time
+  workflow_dispatch:        # "Run workflow" button for manual runs
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v10.4.0
+      - name: Install dependencies (exact versions from uv.lock)
+        run: uv sync --locked
+      - name: Fetch the last 7 days and upsert into Neon
+        run: uv run python -m scripts.run_pipeline --days 7
+        env:
+          DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
