@@ -13,6 +13,7 @@ from app.api.routes import (
     dsa,
     forecast,
     python_core,
+    solar,
     weather,
 )
 from app.core.body_limit import BodySizeLimit
@@ -40,6 +41,7 @@ app.add_middleware(
     BodySizeLimit, max_bytes=6 * 1024 * 1024, paths={"/api/python-core/profile"}
 )
 app.include_router(battery.router)
+app.include_router(solar.router)
 app.include_router(python_core.router)
 app.include_router(weather.router)
 app.include_router(forecast.router)
