@@ -1,5 +1,7 @@
 """Fetch daily weather and sunlight from the Open-Meteo archive API."""
 
+import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
 
@@ -10,6 +12,12 @@ DAILY_VARIABLES = (
     "shortwave_radiation_sum,temperature_2m_max,temperature_2m_min,precipitation_sum"
 )
 MJ_PER_KWH = 3.6  # 1 kWh = 3.6 MJ
+
+# Open-Meteo is sometimes slow from shared cloud runners (GitHub Actions):
+# give each call more time and retry short-lived failures with backoff.
+TIMEOUT_S = 30.0
+MAX_ATTEMPTS = 3
+BACKOFF_S = 2.0  # waits 2 s, then 4 s
 
 # Approximate city-centre coordinates (latitude, longitude).
 CITIES: dict[str, tuple[float, float]] = {
@@ -53,10 +61,29 @@ def parse_daily(city: str, daily: dict[str, list]) -> list[DailyWeather]:
     return rows
 
 
+def _is_retryable(exc: httpx2.HTTPError) -> bool:
+    """Timeouts, dropped connections, rate limits and 5xx are worth a retry."""
+    if isinstance(exc, httpx2.HTTPStatusError):
+        status = exc.response.status_code
+        return status == 429 or status >= 500
+    return isinstance(exc, httpx2.TransportError)
+
+
 def fetch_daily(
-    city: str, start: date, end: date, client: httpx2.Client | None = None
+    city: str,
+    start: date,
+    end: date,
+    client: httpx2.Client | None = None,
+    *,
+    attempts: int = MAX_ATTEMPTS,
+    backoff_s: float = BACKOFF_S,
+    sleep: Callable[[float], None] = time.sleep,
 ) -> list[DailyWeather]:
-    """Fetch one city's daily weather between two dates (inclusive)."""
+    """Fetch one city's daily weather between two dates (inclusive).
+
+    Temporary failures are retried up to `attempts` times; anything else
+    (bad request, malformed data) fails immediately with WeatherFetchError.
+    """
     latitude, longitude = CITIES[city]
     params = {
         "latitude": latitude,
@@ -67,13 +94,26 @@ def fetch_daily(
         "timezone": "Asia/Karachi",
     }
     own_client = client is None
-    http = client or httpx2.Client(timeout=10.0)
+    http = client or httpx2.Client(timeout=TIMEOUT_S)
     try:
-        response = http.get(ARCHIVE_URL, params=params)
-        response.raise_for_status()
-        return parse_daily(city, response.json()["daily"])
-    except (httpx2.HTTPError, KeyError, ValueError) as exc:
-        raise WeatherFetchError(f"Open-Meteo request failed for {city}") from exc
+        for attempt in range(1, attempts + 1):
+            try:
+                response = http.get(ARCHIVE_URL, params=params)
+                response.raise_for_status()
+                return parse_daily(city, response.json()["daily"])
+            except httpx2.HTTPError as exc:
+                if attempt == attempts or not _is_retryable(exc):
+                    raise WeatherFetchError(
+                        f"Open-Meteo request failed for {city} after "
+                        f"{attempt} attempt(s): {type(exc).__name__}"
+                    ) from exc
+                sleep(backoff_s * 2 ** (attempt - 1))
+            except (KeyError, ValueError) as exc:
+                raise WeatherFetchError(
+                    f"Open-Meteo returned unusable data for {city}: "
+                    f"{type(exc).__name__}"
+                ) from exc
+        raise WeatherFetchError(f"Open-Meteo request failed for {city}")
     finally:
         if own_client:
             http.close()

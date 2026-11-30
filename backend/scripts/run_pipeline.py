@@ -5,6 +5,7 @@ Run from backend/:  uv run python -m scripts.run_pipeline --days 30
 
 import argparse
 import logging
+import sys
 
 from sqlalchemy.orm import Session
 
@@ -24,6 +25,11 @@ def main() -> None:
         results = run_pipeline(session, days=args.days)
     for city, count in results.items():
         print(f"{city:15} {count:3} rows")
+
+    # Fail loudly (non-zero exit = red X in GitHub Actions) instead of silently.
+    missing = [city for city, count in results.items() if count == 0]
+    if missing:
+        sys.exit(f"Pipeline incomplete: no rows for {', '.join(missing)}")
 
 
 if __name__ == "__main__":

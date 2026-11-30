@@ -26,7 +26,7 @@ def run_pipeline(
         try:
             rows = fetch_daily(city, start, end, client)
             results[city] = upsert_weather(session, rows)
-        except WeatherFetchError:
-            logger.warning("Skipped %s: weather fetch failed", city)
+        except WeatherFetchError as exc:
+            logger.warning("Skipped %s: %s", city, exc)
             results[city] = 0
     return results
