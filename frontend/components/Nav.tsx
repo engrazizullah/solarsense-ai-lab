@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/forecast", label: "Forecast" },
   { href: "/ask", label: "Ask Solar ✨" },
   { href: "/advisor", label: "Advisor 🤖" },
+  { href: "/solar", label: "Solar Plan" },
   { href: "/battery", label: "Battery" },
   { href: "/data-pipeline", label: "Weather" },
   { href: "/patterns", label: "Patterns" },

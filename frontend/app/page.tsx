@@ -11,6 +11,12 @@ const TOOLS = [
     text: "Tomorrow’s sunlight for your city, from a model trained on 3 years of weather data.",
   },
   {
+    href: "/solar",
+    icon: "☀️",
+    title: "Solar Planner",
+    text: "List your appliances and get the panels, inverter and backup battery you need, from real city sunlight.",
+  },
+  {
     href: "/battery",
     icon: "🔋",
     title: "Battery Calculator",
