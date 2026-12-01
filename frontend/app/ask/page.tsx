@@ -5,6 +5,7 @@ import { type ReactNode, useEffect, useRef, useState } from "react";
 
 import { PageHeader } from "@/components/ui";
 import { type AskResponse, askSolar } from "@/lib/ask";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const EXAMPLES = [
   "What earth resistance should my earth pit have?",
@@ -236,6 +237,7 @@ export default function AskPage() {
       <p className="mt-4 text-center text-xs text-zinc-500">
         AI answers can be wrong. For hands-on electrical work, always use a qualified electrician.
       </p>
+      <HowItsBuilt id="ask" />
     </main>
   );
 }

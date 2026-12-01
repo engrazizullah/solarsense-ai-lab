@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import ForecastStrip from "@/components/ForecastStrip";
 import { Card, ErrorBox, PageHeader } from "@/components/ui";
 import { type ForecastMetrics, type SamplePoint, fetchForecastMetrics } from "@/lib/forecast";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const W = 720;
 const H = 260;
@@ -214,6 +215,7 @@ export default function ForecastPage() {
           </div>
         </>
       )}
+      <HowItsBuilt id="forecast" />
     </main>
   );
 }

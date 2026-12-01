@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { PageHeader } from "@/components/ui";
 import { getAllPosts } from "@/lib/blog";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 export const metadata: Metadata = {
   title: "Solar guides & safety · SolarSense AI Lab",
@@ -41,6 +42,7 @@ export default function BlogPage() {
           </Link>
         ))}
       </div>
+      <HowItsBuilt id="blog" />
     </main>
   );
 }

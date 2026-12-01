@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 
 import { Card, ErrorBox, PageHeader, Segmented } from "@/components/ui";
 import { type BatteryResult, type Chemistry, sizeBattery } from "@/lib/battery";
+import HowItsBuilt from "@/components/HowItsBuilt";
 
 const APPLIANCES = [
   { name: "Ceiling fan", watts: 80, icon: "🌀" },
@@ -207,6 +208,7 @@ export default function BatteryPage() {
           </p>
         </div>
       </div>
+      <HowItsBuilt id="battery" />
     </main>
   );
 }
