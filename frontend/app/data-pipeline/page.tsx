@@ -10,7 +10,7 @@ const RANGES = [30, 90, 365] as const;
 type Range = (typeof RANGES)[number];
 
 const STEPS = [
-  { title: "Fetch", text: "Every morning at 06:30, the Open-Meteo archive API is called for each city." },
+  { title: "Fetch", text: "Every morning a scheduled GitHub Actions job calls the Open-Meteo archive API for each city." },
   { title: "Convert", text: "Sunlight arrives in MJ/m² and is converted to kWh/m² (÷ 3.6)." },
   { title: "Upsert", text: "Rows are saved to PostgreSQL. One row per city per day, never duplicated." },
   { title: "Serve", text: "This page reads the stored data through the FastAPI backend." },

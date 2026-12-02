@@ -154,7 +154,7 @@ export default function PatternsPage() {
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">
       <PageHeader
-        eyebrow="Usage Patterns · Unsupervised ML"
+        eyebrow="Usage Patterns"
         title="What kinds of solar days does Pakistan get?"
         description="Nobody labelled these days. K-Means grouped three years of daily weather by similarity, and each group was named from its centre."
       />

@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 
+import PageBadges from "@/components/PageBadges";
+
 export function PageHeader({
   eyebrow,
   title,
@@ -13,6 +15,7 @@ export function PageHeader({
     <div className="space-y-3 pb-10">
       <p className="text-sm font-semibold uppercase tracking-wider text-amber-600">{eyebrow}</p>
       <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{title}</h1>
+      <PageBadges />
       {description && <p className="max-w-2xl text-lg text-zinc-600">{description}</p>}
     </div>
   );

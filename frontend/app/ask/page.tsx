@@ -114,7 +114,7 @@ export default function AskPage() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
       <PageHeader
-        eyebrow="Ask Solar · AI assistant"
+        eyebrow="Ask Solar"
         title="Ask about your solar system"
         description="Answers come only from our safety and how-to guides, with the sources shown. If the guides don’t cover it, Ask Solar says so instead of guessing."
       />

@@ -82,7 +82,7 @@ export default function PanelDoctorPage() {
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">
       <PageHeader
-        eyebrow="Panel Doctor · Computer Vision"
+        eyebrow="Panel Doctor"
         title="Is your solar panel dirty or damaged?"
         description="Take a clear photo of one panel. A deep-learning model trained on labelled panel photos tells you if it is clean, dusty, covered in bird droppings or snow, or shows signs of damage."
       />
