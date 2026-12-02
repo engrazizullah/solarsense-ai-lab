@@ -1,0 +1,25 @@
+[project]
+name = "panel-doctor-training"
+version = "0.1.0"
+description = "Trains the SolarSense Panel Doctor image classifier (PyTorch) and exports it to ONNX"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.15",
+    "torchvision>=0.29",
+    "mlflow>=3.18",
+    "onnx>=1.23",
+    "onnxscript>=0.7",
+    "onnxruntime>=1.32",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = ["ruff>=0.17.6"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

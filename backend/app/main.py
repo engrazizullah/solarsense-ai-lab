@@ -12,6 +12,7 @@ from app.api.routes import (
     clusters,
     dsa,
     forecast,
+    panel_doctor,
     python_core,
     solar,
     weather,
@@ -38,7 +39,9 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
 app = FastAPI(title="SolarSense AI Lab API", version="0.1.0", lifespan=lifespan)
 # 5 MB file + room for the multipart wrapper; checked before the body is read
 app.add_middleware(
-    BodySizeLimit, max_bytes=6 * 1024 * 1024, paths={"/api/python-core/profile"}
+    BodySizeLimit,
+    max_bytes=6 * 1024 * 1024,
+    paths={"/api/python-core/profile", "/api/panel-doctor/check"},
 )
 app.include_router(battery.router)
 app.include_router(solar.router)
@@ -49,6 +52,7 @@ app.include_router(ask.router)
 app.include_router(advisor.router)
 app.include_router(dsa.router)
 app.include_router(clusters.router)
+app.include_router(panel_doctor.router)
 
 
 @app.get("/health")

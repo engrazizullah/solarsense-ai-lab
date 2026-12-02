@@ -15,6 +15,7 @@ export default function Footer() {
             <li><Link href="/ask" className="hover:text-amber-600">Ask Solar (AI)</Link></li>
             <li><Link href="/advisor" className="hover:text-amber-600">Solar Advisor (agent)</Link></li>
             <li><Link href="/solar" className="hover:text-amber-600">Solar planner</Link></li>
+            <li><Link href="/panel-doctor" className="hover:text-amber-600">Panel Doctor (computer vision)</Link></li>
             <li><Link href="/battery" className="hover:text-amber-600">Battery calculator</Link></li>
             <li><Link href="/data-pipeline" className="hover:text-amber-600">Weather data</Link></li>
             <li><Link href="/patterns" className="hover:text-amber-600">Usage patterns (clustering)</Link></li>
