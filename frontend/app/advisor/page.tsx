@@ -102,7 +102,7 @@ export default function AdvisorPage() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
       <PageHeader
-        eyebrow="Solar Advisor · AI agent"
+        eyebrow="Solar Advisor"
         title="Plan your solar system with an AI agent"
         description="Describe your home and city. The agent decides which tools to use (battery sizing, forecasts, sunlight data and our guides) and shows every step."
       />

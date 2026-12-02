@@ -2,65 +2,14 @@ import Link from "next/link";
 
 import ForecastStrip from "@/components/ForecastStrip";
 import { getAllPosts } from "@/lib/blog";
+import Badge from "@/components/Badge";
 import HowItsBuilt from "@/components/HowItsBuilt";
-
-const TOOLS = [
-  {
-    href: "/forecast",
-    icon: "📈",
-    title: "Solar Forecast",
-    text: "Tomorrow’s sunlight for your city, from a model trained on 3 years of weather data.",
-  },
-  {
-    href: "/solar",
-    icon: "☀️",
-    title: "Solar Planner",
-    text: "List your appliances and get the panels, inverter and backup battery you need, from real city sunlight.",
-  },
-  {
-    href: "/panel-doctor",
-    icon: "📷",
-    title: "Panel Doctor",
-    text: "Upload a photo of a panel: deep learning spots dust, bird droppings, snow or damage.",
-  },
-  {
-    href: "/battery",
-    icon: "🔋",
-    title: "Battery Calculator",
-    text: "Find the right backup size for lithium (LiFePO4), lead-acid or sodium-ion batteries.",
-  },
-  {
-    href: "/data-pipeline",
-    icon: "🌤",
-    title: "Weather Data",
-    text: "Daily sunlight, temperature and rain for 5 cities, updated automatically every morning.",
-  },
-  {
-    href: "/python-core",
-    icon: "🧾",
-    title: "Data Check",
-    text: "Upload your inverter’s CSV export and instantly see gaps, errors and duplicates.",
-  },
-  {
-    href: "/patterns",
-    icon: "🧭",
-    title: "Usage Patterns",
-    text: "Machine learning finds the kinds of solar days each city gets, month by month.",
-  },
-  {
-    href: "/dsa",
-    icon: "🧮",
-    title: "DSA Engine",
-    text: "Classic algorithms on real sunlight: sunniest days, best stretches, streaks, with timings.",
-  },
-];
-
-const SOON = ["🏷 Fair Price Check"];
+import { TAB_GROUPS } from "@/lib/tabs";
 
 const STEPS = [
-  { n: "01", title: "Collect", text: "Weather for 5 cities is fetched every morning at 06:30." },
+  { n: "01", title: "Collect", text: "Weather for 5 cities is fetched every morning by a scheduled GitHub Actions job." },
   { n: "02", title: "Store", text: "Saved in PostgreSQL, with no duplicates even if a job re-runs." },
-  { n: "03", title: "Predict", text: "A tested model forecasts tomorrow and is checked against a baseline." },
+  { n: "03", title: "Learn", text: "Tested models forecast sunlight, find day patterns and check panel photos." },
   { n: "04", title: "Serve", text: "A fast API powers this website and every tool on it." },
 ];
 
@@ -86,21 +35,21 @@ export default function Home() {
             count
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg text-zinc-600">
-            Forecast tomorrow’s sunlight, size your battery backup and learn how to run a safe solar system,
-            powered by real weather data and machine learning.
+            Plan your panels, inverter and battery, check a panel from a photo and get answers on running a safe
+            system, powered by real weather data, machine learning and AI.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
-              href="/forecast"
+              href="/solar"
               className="rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-zinc-700"
             >
-              See tomorrow’s sun →
+              Plan my solar system →
             </Link>
             <Link
-              href="/battery"
+              href="/panel-doctor"
               className="rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold transition hover:border-amber-500 hover:text-amber-700"
             >
-              Size a battery
+              Check a panel photo
             </Link>
           </div>
         </div>
@@ -108,7 +57,7 @@ export default function Home() {
 
       <section className="mx-auto max-w-6xl space-y-4 px-6">
         <div className="flex flex-wrap items-end justify-between gap-2">
-          <h2 className="text-2xl font-bold tracking-tight">Tomorrow’s sunlight</h2>
+          <h2 className="text-2xl font-bold tracking-tight">Next-day sunlight forecast</h2>
           <Link href="/forecast" className="text-sm font-medium text-amber-700 hover:underline">
             How accurate is this? →
           </Link>
@@ -116,67 +65,59 @@ export default function Home() {
         <ForecastStrip />
       </section>
 
-      <section className="mx-auto mt-20 max-w-6xl space-y-6 px-6">
+      <section className="mx-auto mt-20 max-w-6xl space-y-10 px-6">
         <h2 className="text-2xl font-bold tracking-tight">Tools</h2>
-        <div className="grid gap-4 sm:grid-cols-2">
-          {[
-            {
-              href: "/ask",
-              icon: "💬",
-              title: "Ask Solar",
-              tag: "RAG",
-              text: "Questions answered from our guides, with sources shown.",
-            },
-            {
-              href: "/advisor",
-              icon: "🤖",
-              title: "Solar Advisor",
-              tag: "AI agent",
-              text: "Describe your home; the agent sizes batteries, checks forecasts and shows its steps.",
-            },
-          ].map((f) => (
-            <Link
-              key={f.href}
-              href={f.href}
-              className="group flex gap-4 rounded-2xl bg-linear-to-br from-zinc-900 to-zinc-800 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
-            >
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-linear-to-br from-amber-400 to-orange-500 text-2xl">
-                {f.icon}
-              </span>
-              <span className="space-y-1">
-                <span className="block font-semibold">
-                  {f.title} → <span className="ml-1 rounded-full bg-white/15 px-2 py-0.5 text-xs">{f.tag}</span>
-                </span>
-                <span className="block text-sm text-zinc-300">{f.text}</span>
-              </span>
-            </Link>
-          ))}
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2">
-          {TOOLS.map((t) => (
-            <Link
-              key={t.href}
-              href={t.href}
-              className="group flex gap-4 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md"
-            >
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-50 text-2xl">
-                {t.icon}
-              </span>
-              <span className="space-y-1">
-                <span className="block font-semibold group-hover:text-amber-700">{t.title} →</span>
-                <span className="block text-sm text-zinc-600">{t.text}</span>
-              </span>
-            </Link>
-          ))}
-        </div>
-        <div className="flex flex-wrap items-center gap-2 text-sm text-zinc-500">
-          <span>Coming soon:</span>
-          {SOON.map((s) => (
-            <span key={s} className="rounded-full border border-dashed border-zinc-300 px-3 py-1">
-              {s}
-            </span>
-          ))}
-        </div>
+        {TAB_GROUPS.map((group, gi) => (
+          <div key={group.label} className="space-y-4">
+            <h3 className="text-sm font-semibold uppercase tracking-wider text-zinc-500">{group.label}</h3>
+            <div className={`grid gap-4 ${group.tabs.length === 3 ? "md:grid-cols-3" : "sm:grid-cols-2"}`}>
+              {group.tabs.map((t) =>
+                gi === 0 ? (
+                  <Link
+                    key={t.href}
+                    href={t.href}
+                    className="group flex flex-col gap-3 rounded-2xl bg-linear-to-br from-zinc-900 to-zinc-800 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                  >
+                    <span className="grid h-12 w-12 place-items-center rounded-xl bg-linear-to-br from-amber-400 to-orange-500 text-2xl">
+                      {t.icon}
+                    </span>
+                    <span className="font-semibold">{t.label} →</span>
+                    <span className="flex flex-wrap gap-1.5">
+                      {t.badges.map((b) => (
+                        <Badge key={b} tone="dark">
+                          {b}
+                        </Badge>
+                      ))}
+                    </span>
+                    <span className="text-sm text-zinc-300">{t.blurb}</span>
+                  </Link>
+                ) : (
+                  <Link
+                    key={t.href}
+                    href={t.href}
+                    className="group flex gap-4 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md"
+                  >
+                    <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-50 text-2xl">
+                      {t.icon}
+                    </span>
+                    <span className="space-y-1.5">
+                      <span className="flex flex-wrap items-center gap-1.5">
+                        <span className="font-semibold group-hover:text-amber-700">{t.label} →</span>
+                        {t.badges.map((b) => (
+                          <Badge key={b}>{b}</Badge>
+                        ))}
+                      </span>
+                      <span className="block text-sm text-zinc-600">{t.blurb}</span>
+                    </span>
+                  </Link>
+                ),
+              )}
+            </div>
+          </div>
+        ))}
+        <p className="text-sm text-zinc-500">
+          Coming soon: <span className="rounded-full border border-dashed border-zinc-300 px-3 py-1">🏷 Fair Price Check</span>
+        </p>
       </section>
 
       <section className="mx-auto mt-20 max-w-6xl space-y-6 px-6">

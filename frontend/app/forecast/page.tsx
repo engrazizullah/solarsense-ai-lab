@@ -88,7 +88,7 @@ export default function ForecastPage() {
     <main className="mx-auto max-w-6xl px-6 py-12">
       <PageHeader
         eyebrow="Solar Forecast"
-        title="How sunny will tomorrow be?"
+        title="How sunny will the next day be?"
         description="Next-day sunlight for 5 cities, from a machine-learning model trained on 3 years of real weather data."
       />
 
