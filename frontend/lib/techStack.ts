@@ -109,6 +109,28 @@ export const TECH: Record<string, TechInfo> = {
       "The larger of two checks wins, so an AC can run on solar at noon.",
     ],
   },
+  panelDoctor: {
+    summary: "Deep learning for computer vision: a CNN fine-tuned with PyTorch on labelled panel photos, served without PyTorch.",
+    flow: [
+      { label: "Dataset", detail: "6 classes · train / valid / test · leakage check" },
+      { label: "Transfer learning", detail: "MobileNetV3 (ImageNet) · new last layer" },
+      { label: "Train on Mac GPU", detail: "PyTorch MPS · head, then fine-tune · class weights" },
+      { label: "Track & choose", detail: "MLflow · Small vs Large chosen on validation" },
+      { label: "Export", detail: "ONNX (6 MB) · checked equal to PyTorch" },
+      { label: "Serve", detail: "FastAPI + onnxruntime · ~50 ms per photo" },
+    ],
+    tech: [
+      { group: "Training", items: ["PyTorch", "torchvision", "Data augmentation", "Early stopping", "MLflow"] },
+      { group: "Serving", items: ["ONNX", "onnxruntime", "Pillow", "NumPy", "FastAPI"] },
+      { group: "Safety", items: ["Image type & size checks", "Decompression-bomb guard", "Rate limit", "Photos not stored"] },
+      { group: "Quality", items: ["Macro-F1", "Confusion matrix", "14 tests", "Model card"] },
+    ],
+    ideas: [
+      "PyTorch is too big for a 512 MB server, so the model is exported to ONNX and runs with onnxruntime (+45 MB).",
+      "The model was chosen on validation and the test set was used once, so the reported score is honest.",
+      "Low confidence says 'not sure' instead of guessing; the weak class (cracks) is shown openly.",
+    ],
+  },
   battery: {
     summary: "Battery bank sizing for three chemistries: a pure, tested calculation.",
     flow: [

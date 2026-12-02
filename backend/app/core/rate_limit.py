@@ -105,3 +105,13 @@ upload_global_limiter = RateLimiter(limit=30, window_s=60)
 def limit_upload(request: Request) -> None:
     """FastAPI dependency: 10 CSV checks per minute per visitor, 30 in total."""
     _enforce(upload_limiter, upload_global_limiter, request)
+
+
+# image classification: CPU work on a small server
+image_limiter = RateLimiter(limit=10, window_s=60)
+image_global_limiter = RateLimiter(limit=30, window_s=60)
+
+
+def limit_image(request: Request) -> None:
+    """FastAPI dependency: 10 photo checks per minute per visitor, 30 in total."""
+    _enforce(image_limiter, image_global_limiter, request)

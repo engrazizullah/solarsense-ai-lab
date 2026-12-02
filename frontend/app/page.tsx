@@ -18,6 +18,12 @@ const TOOLS = [
     text: "List your appliances and get the panels, inverter and backup battery you need, from real city sunlight.",
   },
   {
+    href: "/panel-doctor",
+    icon: "📷",
+    title: "Panel Doctor",
+    text: "Upload a photo of a panel: deep learning spots dust, bird droppings, snow or damage.",
+  },
+  {
     href: "/battery",
     icon: "🔋",
     title: "Battery Calculator",
@@ -49,7 +55,7 @@ const TOOLS = [
   },
 ];
 
-const SOON = ["📷 Panel Doctor", "🏷 Fair Price Check"];
+const SOON = ["🏷 Fair Price Check"];
 
 const STEPS = [
   { n: "01", title: "Collect", text: "Weather for 5 cities is fetched every morning at 06:30." },

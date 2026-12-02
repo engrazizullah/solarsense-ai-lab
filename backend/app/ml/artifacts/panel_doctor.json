@@ -1,0 +1,235 @@
+{
+  "arch": "mobilenet_v3_small",
+  "labels": [
+    "Bird-drop",
+    "Clean",
+    "Dusty",
+    "Electrical-damage",
+    "Physical-Damage",
+    "Snow-Covered"
+  ],
+  "image_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "trained_at": "2026-11-30T18:07:05+00:00",
+  "train_minutes": 9.8,
+  "device": "mps",
+  "dataset": {
+    "name": "solar panel classification (Roboflow Universe, v1)",
+    "url": "https://universe.roboflow.com/solar-panel-wtfa8/solar-panel-classification-xembb",
+    "license": "CC BY 4.0",
+    "train_images": 1662,
+    "valid_images": 160,
+    "test_images": 79,
+    "train_per_class": {
+      "Bird-drop": 312,
+      "Clean": 399,
+      "Dusty": 423,
+      "Electrical-damage": 177,
+      "Physical-Damage": 108,
+      "Snow-Covered": 243
+    },
+    "leaked_removed": {
+      "valid": 0,
+      "test": 0
+    }
+  },
+  "validation": {
+    "accuracy": 0.8438,
+    "macro_f1": 0.8489,
+    "per_class": {
+      "Bird-drop": {
+        "precision": 0.853,
+        "recall": 0.879,
+        "f1": 0.866,
+        "support": 33
+      },
+      "Clean": {
+        "precision": 0.769,
+        "recall": 0.882,
+        "f1": 0.822,
+        "support": 34
+      },
+      "Dusty": {
+        "precision": 0.875,
+        "recall": 0.677,
+        "f1": 0.764,
+        "support": 31
+      },
+      "Electrical-damage": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "support": 24
+      },
+      "Physical-Damage": {
+        "precision": 0.818,
+        "recall": 0.947,
+        "f1": 0.878,
+        "support": 19
+      },
+      "Snow-Covered": {
+        "precision": 0.941,
+        "recall": 0.842,
+        "f1": 0.889,
+        "support": 19
+      }
+    },
+    "confusion_matrix": [
+      [
+        29,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        30,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        6,
+        21,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        21,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        16
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.8734,
+    "macro_f1": 0.8498,
+    "per_class": {
+      "Bird-drop": {
+        "precision": 0.818,
+        "recall": 0.9,
+        "f1": 0.857,
+        "support": 20
+      },
+      "Clean": {
+        "precision": 0.895,
+        "recall": 0.944,
+        "f1": 0.919,
+        "support": 18
+      },
+      "Dusty": {
+        "precision": 0.818,
+        "recall": 0.818,
+        "f1": 0.818,
+        "support": 11
+      },
+      "Electrical-damage": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.889,
+        "support": 8
+      },
+      "Physical-Damage": {
+        "precision": 1.0,
+        "recall": 0.444,
+        "f1": 0.615,
+        "support": 9
+      },
+      "Snow-Covered": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 13
+      }
+    },
+    "confusion_matrix": [
+      [
+        18,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        17,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        1,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  "onnx": {
+    "agreement": 1.0,
+    "max_prob_diff": 2e-06,
+    "max_preprocess_diff": 0.0,
+    "size_mb": 6.39
+  }
+}

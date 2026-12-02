@@ -227,6 +227,8 @@ __marimo__/
 data/
 ml/models/
 mlruns/
+ml/panel_doctor/outputs/
+ml/panel_doctor/mlflow.db
 
 # Website packages and build output
 node_modules/

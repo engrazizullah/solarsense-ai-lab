@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/ask", label: "Ask Solar ✨" },
   { href: "/advisor", label: "Advisor 🤖" },
   { href: "/solar", label: "Solar Plan" },
+  { href: "/panel-doctor", label: "Panel Doctor 📷" },
   { href: "/battery", label: "Battery" },
   { href: "/data-pipeline", label: "Weather" },
   { href: "/patterns", label: "Patterns" },
